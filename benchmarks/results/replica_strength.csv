@@ -1,0 +1,7 @@
+domain,replicas,auroc
+retail,strong verified by weaker,0.879804
+retail,strong verified by strong,0.909093
+retail,weak verified by weak,0.927168
+airline,strong verified by weaker,0.801436
+airline,strong verified by strong,0.860896
+airline,weak verified by weak,0.880441

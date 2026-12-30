@@ -1,0 +1,19 @@
+profile,policy,false_alarms,deadline_ms,reads,wait_ms
+LinkedIn SSD,immediate,0.025915,0,1,0
+LinkedIn SSD,fixed 10 ms,0,10,1,10
+LinkedIn SSD,fixed 100 ms,0,100,1,100
+LinkedIn SSD,"calibrated, alpha=0.05",0.026295,0,1,0
+LinkedIn SSD,"calibrated, alpha=0.01",0.0099925,0.600115,1.14708,0.0113217
+LinkedIn SSD,"calibrated, alpha=0.001",0.00098,2.12097,1.10748,0.020757
+LinkedIn disk,immediate,0.56371,0,1,0
+LinkedIn disk,fixed 10 ms,0.07466,10,1,10
+LinkedIn disk,fixed 100 ms,0.0004,100,1,100
+LinkedIn disk,"calibrated, alpha=0.05",0.0510075,12.2508,3.43959,3.06482
+LinkedIn disk,"calibrated, alpha=0.01",0.0095125,22.5477,3.03263,3.67928
+LinkedIn disk,"calibrated, alpha=0.001",0.000955,79.889,2.40663,4.19937
+Yammer,immediate,0.11294,0,1,0
+Yammer,fixed 10 ms,0.060475,10,1,10
+Yammer,fixed 100 ms,0.044675,100,1,100
+Yammer,"calibrated, alpha=0.05",0.0498175,70.4323,1.51573,4.16553
+Yammer,"calibrated, alpha=0.01",0.0104875,639.913,1.35645,22.9853
+Yammer,"calibrated, alpha=0.001",0.000985,1559.32,1.28381,30.8415

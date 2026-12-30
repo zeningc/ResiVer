@@ -1,0 +1,1588 @@
+domain,seed,tool,traces,variant,false_alarms,recall
+retail,0,modify_pending_order_address,3,full,0,1
+retail,0,modify_pending_order_address,3,no surviving set,0,1
+retail,0,modify_pending_order_address,3,no relational terms,0,1
+retail,0,modify_pending_order_address,5,full,0,1
+retail,0,modify_pending_order_address,5,no surviving set,0,1
+retail,0,modify_pending_order_address,5,no relational terms,0,1
+retail,0,modify_pending_order_address,10,full,0,1
+retail,0,modify_pending_order_address,10,no surviving set,0,1
+retail,0,modify_pending_order_address,10,no relational terms,0,1
+retail,0,modify_pending_order_address,20,full,0,1
+retail,0,modify_pending_order_address,20,no surviving set,0,1
+retail,0,modify_pending_order_address,20,no relational terms,0,1
+retail,0,modify_pending_order_address,40,full,0,1
+retail,0,modify_pending_order_address,40,no surviving set,0,1
+retail,0,modify_pending_order_address,40,no relational terms,0,1
+retail,0,modify_pending_order_address,80,full,0,1
+retail,0,modify_pending_order_address,80,no surviving set,0,1
+retail,0,modify_pending_order_address,80,no relational terms,0,1
+retail,0,modify_pending_order_address,160,full,0,1
+retail,0,modify_pending_order_address,160,no surviving set,0,1
+retail,0,modify_pending_order_address,160,no relational terms,0,1
+retail,0,exchange_delivered_order_items,3,full,0,1
+retail,0,exchange_delivered_order_items,3,no surviving set,0.1,1
+retail,0,exchange_delivered_order_items,3,no relational terms,0.925,1
+retail,0,exchange_delivered_order_items,5,full,0,1
+retail,0,exchange_delivered_order_items,5,no surviving set,0.1,1
+retail,0,exchange_delivered_order_items,5,no relational terms,0,0.9875
+retail,0,exchange_delivered_order_items,10,full,0,1
+retail,0,exchange_delivered_order_items,10,no surviving set,0.025,1
+retail,0,exchange_delivered_order_items,10,no relational terms,0,0.9875
+retail,0,exchange_delivered_order_items,20,full,0,1
+retail,0,exchange_delivered_order_items,20,no surviving set,0.025,1
+retail,0,exchange_delivered_order_items,20,no relational terms,0,0.9875
+retail,0,exchange_delivered_order_items,40,full,0,1
+retail,0,exchange_delivered_order_items,40,no surviving set,0,1
+retail,0,exchange_delivered_order_items,40,no relational terms,0,0.9875
+retail,0,exchange_delivered_order_items,80,full,0,1
+retail,0,exchange_delivered_order_items,80,no surviving set,0,1
+retail,0,exchange_delivered_order_items,80,no relational terms,0,0.9875
+retail,0,exchange_delivered_order_items,160,full,0,1
+retail,0,exchange_delivered_order_items,160,no surviving set,0,1
+retail,0,exchange_delivered_order_items,160,no relational terms,0,0.9875
+retail,0,return_delivered_order_items,3,full,0,1
+retail,0,return_delivered_order_items,3,no surviving set,0,1
+retail,0,return_delivered_order_items,3,no relational terms,0,1
+retail,0,return_delivered_order_items,5,full,0,1
+retail,0,return_delivered_order_items,5,no surviving set,0,1
+retail,0,return_delivered_order_items,5,no relational terms,0,1
+retail,0,return_delivered_order_items,10,full,0,1
+retail,0,return_delivered_order_items,10,no surviving set,0,1
+retail,0,return_delivered_order_items,10,no relational terms,0,1
+retail,0,return_delivered_order_items,20,full,0,1
+retail,0,return_delivered_order_items,20,no surviving set,0,1
+retail,0,return_delivered_order_items,20,no relational terms,0,1
+retail,0,return_delivered_order_items,40,full,0,1
+retail,0,return_delivered_order_items,40,no surviving set,0,1
+retail,0,return_delivered_order_items,40,no relational terms,0,1
+retail,0,return_delivered_order_items,80,full,0,1
+retail,0,return_delivered_order_items,80,no surviving set,0,1
+retail,0,return_delivered_order_items,80,no relational terms,0,1
+retail,0,return_delivered_order_items,160,full,0,1
+retail,0,return_delivered_order_items,160,no surviving set,0,1
+retail,0,return_delivered_order_items,160,no relational terms,0,1
+retail,0,cancel_pending_order,3,full,0.275,0.95
+retail,0,cancel_pending_order,3,no surviving set,0.275,0.9625
+retail,0,cancel_pending_order,3,no relational terms,1,1
+retail,0,cancel_pending_order,5,full,0.275,0.95
+retail,0,cancel_pending_order,5,no surviving set,0.275,0.9625
+retail,0,cancel_pending_order,5,no relational terms,0.275,0.9125
+retail,0,cancel_pending_order,10,full,0,0.9875
+retail,0,cancel_pending_order,10,no surviving set,0.175,1
+retail,0,cancel_pending_order,10,no relational terms,0.175,0.9375
+retail,0,cancel_pending_order,20,full,0,0.9875
+retail,0,cancel_pending_order,20,no surviving set,0,1
+retail,0,cancel_pending_order,20,no relational terms,0.175,0.9375
+retail,0,cancel_pending_order,40,full,0,0.9875
+retail,0,cancel_pending_order,40,no surviving set,0,1
+retail,0,cancel_pending_order,40,no relational terms,0,0.9375
+retail,0,cancel_pending_order,80,full,0,0.9875
+retail,0,cancel_pending_order,80,no surviving set,0,1
+retail,0,cancel_pending_order,80,no relational terms,0,0.9375
+retail,0,cancel_pending_order,160,full,0,0.9875
+retail,0,cancel_pending_order,160,no surviving set,0,1
+retail,0,cancel_pending_order,160,no relational terms,0,0.9375
+retail,0,modify_user_address,3,full,0,0.925
+retail,0,modify_user_address,3,no surviving set,0,1
+retail,0,modify_user_address,3,no relational terms,0,0.925
+retail,0,modify_user_address,5,full,0,1
+retail,0,modify_user_address,5,no surviving set,0,1
+retail,0,modify_user_address,5,no relational terms,0,1
+retail,0,modify_user_address,10,full,0,1
+retail,0,modify_user_address,10,no surviving set,0,1
+retail,0,modify_user_address,10,no relational terms,0,1
+retail,0,modify_user_address,20,full,0,1
+retail,0,modify_user_address,20,no surviving set,0,1
+retail,0,modify_user_address,20,no relational terms,0,1
+retail,0,modify_user_address,40,full,0,1
+retail,0,modify_user_address,40,no surviving set,0,1
+retail,0,modify_user_address,40,no relational terms,0,1
+retail,0,modify_user_address,80,full,0,1
+retail,0,modify_user_address,80,no surviving set,0,1
+retail,0,modify_user_address,80,no relational terms,0,1
+retail,0,modify_pending_order_payment,3,full,0.0714286,1
+retail,0,modify_pending_order_payment,3,no surviving set,0.0714286,1
+retail,0,modify_pending_order_payment,3,no relational terms,0.0714286,1
+retail,0,modify_pending_order_payment,5,full,0.0714286,0.9875
+retail,0,modify_pending_order_payment,5,no surviving set,0.0714286,1
+retail,0,modify_pending_order_payment,5,no relational terms,0.0714286,1
+retail,0,modify_pending_order_payment,10,full,0.0714286,0.9875
+retail,0,modify_pending_order_payment,10,no surviving set,0.0714286,1
+retail,0,modify_pending_order_payment,10,no relational terms,0.0714286,1
+retail,0,modify_pending_order_items,3,full,0.575,0.975
+retail,0,modify_pending_order_items,3,no surviving set,0.575,0.975
+retail,0,modify_pending_order_items,3,no relational terms,1,1
+retail,0,modify_pending_order_items,5,full,0.6,0.975
+retail,0,modify_pending_order_items,5,no surviving set,0.6,0.975
+retail,0,modify_pending_order_items,5,no relational terms,0.6,0.9625
+retail,0,modify_pending_order_items,10,full,0,1
+retail,0,modify_pending_order_items,10,no surviving set,0,1
+retail,0,modify_pending_order_items,10,no relational terms,0.15,0.975
+retail,0,modify_pending_order_items,20,full,0,1
+retail,0,modify_pending_order_items,20,no surviving set,0,1
+retail,0,modify_pending_order_items,20,no relational terms,0.15,0.975
+retail,0,modify_pending_order_items,40,full,0,1
+retail,0,modify_pending_order_items,40,no surviving set,0,1
+retail,0,modify_pending_order_items,40,no relational terms,0.15,0.975
+retail,0,modify_pending_order_items,80,full,0,1
+retail,0,modify_pending_order_items,80,no surviving set,0,1
+retail,0,modify_pending_order_items,80,no relational terms,0,0.975
+retail,0,modify_pending_order_items,160,full,0,1
+retail,0,modify_pending_order_items,160,no surviving set,0,1
+retail,0,modify_pending_order_items,160,no relational terms,0,0.975
+retail,1,modify_pending_order_address,3,full,0,1
+retail,1,modify_pending_order_address,3,no surviving set,0,1
+retail,1,modify_pending_order_address,3,no relational terms,0,1
+retail,1,modify_pending_order_address,5,full,0,1
+retail,1,modify_pending_order_address,5,no surviving set,0,1
+retail,1,modify_pending_order_address,5,no relational terms,0,1
+retail,1,modify_pending_order_address,10,full,0,1
+retail,1,modify_pending_order_address,10,no surviving set,0,1
+retail,1,modify_pending_order_address,10,no relational terms,0,1
+retail,1,modify_pending_order_address,20,full,0,1
+retail,1,modify_pending_order_address,20,no surviving set,0,1
+retail,1,modify_pending_order_address,20,no relational terms,0,1
+retail,1,modify_pending_order_address,40,full,0,1
+retail,1,modify_pending_order_address,40,no surviving set,0,1
+retail,1,modify_pending_order_address,40,no relational terms,0,1
+retail,1,modify_pending_order_address,80,full,0,1
+retail,1,modify_pending_order_address,80,no surviving set,0,1
+retail,1,modify_pending_order_address,80,no relational terms,0,1
+retail,1,modify_pending_order_address,160,full,0,1
+retail,1,modify_pending_order_address,160,no surviving set,0,1
+retail,1,modify_pending_order_address,160,no relational terms,0,1
+retail,1,exchange_delivered_order_items,3,full,0,1
+retail,1,exchange_delivered_order_items,3,no surviving set,0.05,1
+retail,1,exchange_delivered_order_items,3,no relational terms,0.9,1
+retail,1,exchange_delivered_order_items,5,full,0,1
+retail,1,exchange_delivered_order_items,5,no surviving set,0.05,1
+retail,1,exchange_delivered_order_items,5,no relational terms,0,0.9875
+retail,1,exchange_delivered_order_items,10,full,0,1
+retail,1,exchange_delivered_order_items,10,no surviving set,0.025,1
+retail,1,exchange_delivered_order_items,10,no relational terms,0,0.9875
+retail,1,exchange_delivered_order_items,20,full,0,1
+retail,1,exchange_delivered_order_items,20,no surviving set,0.025,1
+retail,1,exchange_delivered_order_items,20,no relational terms,0,0.9875
+retail,1,exchange_delivered_order_items,40,full,0,1
+retail,1,exchange_delivered_order_items,40,no surviving set,0.025,1
+retail,1,exchange_delivered_order_items,40,no relational terms,0,0.9875
+retail,1,exchange_delivered_order_items,80,full,0,1
+retail,1,exchange_delivered_order_items,80,no surviving set,0,1
+retail,1,exchange_delivered_order_items,80,no relational terms,0,0.9875
+retail,1,exchange_delivered_order_items,160,full,0,1
+retail,1,exchange_delivered_order_items,160,no surviving set,0,1
+retail,1,exchange_delivered_order_items,160,no relational terms,0,0.9875
+retail,1,return_delivered_order_items,3,full,0,1
+retail,1,return_delivered_order_items,3,no surviving set,0,1
+retail,1,return_delivered_order_items,3,no relational terms,0,1
+retail,1,return_delivered_order_items,5,full,0,1
+retail,1,return_delivered_order_items,5,no surviving set,0,1
+retail,1,return_delivered_order_items,5,no relational terms,0,1
+retail,1,return_delivered_order_items,10,full,0,1
+retail,1,return_delivered_order_items,10,no surviving set,0,1
+retail,1,return_delivered_order_items,10,no relational terms,0,1
+retail,1,return_delivered_order_items,20,full,0,1
+retail,1,return_delivered_order_items,20,no surviving set,0,1
+retail,1,return_delivered_order_items,20,no relational terms,0,1
+retail,1,return_delivered_order_items,40,full,0,1
+retail,1,return_delivered_order_items,40,no surviving set,0,1
+retail,1,return_delivered_order_items,40,no relational terms,0,1
+retail,1,return_delivered_order_items,80,full,0,1
+retail,1,return_delivered_order_items,80,no surviving set,0,1
+retail,1,return_delivered_order_items,80,no relational terms,0,1
+retail,1,return_delivered_order_items,160,full,0,1
+retail,1,return_delivered_order_items,160,no surviving set,0,1
+retail,1,return_delivered_order_items,160,no relational terms,0,1
+retail,1,cancel_pending_order,3,full,0.225,0.975
+retail,1,cancel_pending_order,3,no surviving set,0.225,0.975
+retail,1,cancel_pending_order,3,no relational terms,1,1
+retail,1,cancel_pending_order,5,full,0.225,0.975
+retail,1,cancel_pending_order,5,no surviving set,0.225,0.975
+retail,1,cancel_pending_order,5,no relational terms,0.9,1
+retail,1,cancel_pending_order,10,full,0,1
+retail,1,cancel_pending_order,10,no surviving set,0,1
+retail,1,cancel_pending_order,10,no relational terms,0.15,0.925
+retail,1,cancel_pending_order,20,full,0,1
+retail,1,cancel_pending_order,20,no surviving set,0,1
+retail,1,cancel_pending_order,20,no relational terms,0.15,0.9375
+retail,1,cancel_pending_order,40,full,0,1
+retail,1,cancel_pending_order,40,no surviving set,0,1
+retail,1,cancel_pending_order,40,no relational terms,0,0.9125
+retail,1,cancel_pending_order,80,full,0,1
+retail,1,cancel_pending_order,80,no surviving set,0,1
+retail,1,cancel_pending_order,80,no relational terms,0,0.9125
+retail,1,cancel_pending_order,160,full,0,1
+retail,1,cancel_pending_order,160,no surviving set,0,1
+retail,1,cancel_pending_order,160,no relational terms,0,0.9125
+retail,1,modify_user_address,3,full,0.025,0.9375
+retail,1,modify_user_address,3,no surviving set,0.025,0.9875
+retail,1,modify_user_address,3,no relational terms,0.025,0.9375
+retail,1,modify_user_address,5,full,0.025,0.9875
+retail,1,modify_user_address,5,no surviving set,0.025,0.9875
+retail,1,modify_user_address,5,no relational terms,0.025,0.9875
+retail,1,modify_user_address,10,full,0,1
+retail,1,modify_user_address,10,no surviving set,0,1
+retail,1,modify_user_address,10,no relational terms,0,1
+retail,1,modify_user_address,20,full,0,1
+retail,1,modify_user_address,20,no surviving set,0,1
+retail,1,modify_user_address,20,no relational terms,0,1
+retail,1,modify_user_address,40,full,0,1
+retail,1,modify_user_address,40,no surviving set,0,1
+retail,1,modify_user_address,40,no relational terms,0,1
+retail,1,modify_user_address,80,full,0,1
+retail,1,modify_user_address,80,no surviving set,0,1
+retail,1,modify_user_address,80,no relational terms,0,1
+retail,1,modify_pending_order_payment,3,full,0,1
+retail,1,modify_pending_order_payment,3,no surviving set,0,1
+retail,1,modify_pending_order_payment,3,no relational terms,0,1
+retail,1,modify_pending_order_payment,5,full,0,1
+retail,1,modify_pending_order_payment,5,no surviving set,0,1
+retail,1,modify_pending_order_payment,5,no relational terms,0,1
+retail,1,modify_pending_order_payment,10,full,0,1
+retail,1,modify_pending_order_payment,10,no surviving set,0,1
+retail,1,modify_pending_order_payment,10,no relational terms,0,0.9375
+retail,1,modify_pending_order_items,3,full,0.4,0.9625
+retail,1,modify_pending_order_items,3,no surviving set,0.4,0.9625
+retail,1,modify_pending_order_items,3,no relational terms,1,1
+retail,1,modify_pending_order_items,5,full,0.525,1
+retail,1,modify_pending_order_items,5,no surviving set,0.525,1
+retail,1,modify_pending_order_items,5,no relational terms,0.525,0.9375
+retail,1,modify_pending_order_items,10,full,0,1
+retail,1,modify_pending_order_items,10,no surviving set,0,1
+retail,1,modify_pending_order_items,10,no relational terms,0.125,0.9375
+retail,1,modify_pending_order_items,20,full,0,1
+retail,1,modify_pending_order_items,20,no surviving set,0,1
+retail,1,modify_pending_order_items,20,no relational terms,0.175,0.9375
+retail,1,modify_pending_order_items,40,full,0,1
+retail,1,modify_pending_order_items,40,no surviving set,0,1
+retail,1,modify_pending_order_items,40,no relational terms,0,0.9375
+retail,1,modify_pending_order_items,80,full,0,1
+retail,1,modify_pending_order_items,80,no surviving set,0,1
+retail,1,modify_pending_order_items,80,no relational terms,0,0.9375
+retail,1,modify_pending_order_items,160,full,0,1
+retail,1,modify_pending_order_items,160,no surviving set,0,1
+retail,1,modify_pending_order_items,160,no relational terms,0,0.9375
+retail,2,modify_pending_order_address,3,full,0.025,0.9875
+retail,2,modify_pending_order_address,3,no surviving set,0.025,1
+retail,2,modify_pending_order_address,3,no relational terms,0.025,0.9875
+retail,2,modify_pending_order_address,5,full,0.025,0.9875
+retail,2,modify_pending_order_address,5,no surviving set,0.025,1
+retail,2,modify_pending_order_address,5,no relational terms,0.025,0.9875
+retail,2,modify_pending_order_address,10,full,0.025,0.9875
+retail,2,modify_pending_order_address,10,no surviving set,0.025,1
+retail,2,modify_pending_order_address,10,no relational terms,0.025,0.9875
+retail,2,modify_pending_order_address,20,full,0.025,1
+retail,2,modify_pending_order_address,20,no surviving set,0.025,1
+retail,2,modify_pending_order_address,20,no relational terms,0.025,1
+retail,2,modify_pending_order_address,40,full,0.025,1
+retail,2,modify_pending_order_address,40,no surviving set,0.025,1
+retail,2,modify_pending_order_address,40,no relational terms,0.025,1
+retail,2,modify_pending_order_address,80,full,0.025,1
+retail,2,modify_pending_order_address,80,no surviving set,0.025,1
+retail,2,modify_pending_order_address,80,no relational terms,0.025,1
+retail,2,modify_pending_order_address,160,full,0.025,1
+retail,2,modify_pending_order_address,160,no surviving set,0.025,1
+retail,2,modify_pending_order_address,160,no relational terms,0.025,1
+retail,2,exchange_delivered_order_items,3,full,0,1
+retail,2,exchange_delivered_order_items,3,no surviving set,0.075,1
+retail,2,exchange_delivered_order_items,3,no relational terms,0.925,1
+retail,2,exchange_delivered_order_items,5,full,0,1
+retail,2,exchange_delivered_order_items,5,no surviving set,0.075,1
+retail,2,exchange_delivered_order_items,5,no relational terms,0,0.9375
+retail,2,exchange_delivered_order_items,10,full,0,1
+retail,2,exchange_delivered_order_items,10,no surviving set,0.075,1
+retail,2,exchange_delivered_order_items,10,no relational terms,0,0.9375
+retail,2,exchange_delivered_order_items,20,full,0,1
+retail,2,exchange_delivered_order_items,20,no surviving set,0.075,1
+retail,2,exchange_delivered_order_items,20,no relational terms,0,0.9375
+retail,2,exchange_delivered_order_items,40,full,0,1
+retail,2,exchange_delivered_order_items,40,no surviving set,0.075,1
+retail,2,exchange_delivered_order_items,40,no relational terms,0,0.9375
+retail,2,exchange_delivered_order_items,80,full,0,1
+retail,2,exchange_delivered_order_items,80,no surviving set,0,1
+retail,2,exchange_delivered_order_items,80,no relational terms,0,0.9375
+retail,2,exchange_delivered_order_items,160,full,0,1
+retail,2,exchange_delivered_order_items,160,no surviving set,0,1
+retail,2,exchange_delivered_order_items,160,no relational terms,0,0.9375
+retail,2,return_delivered_order_items,3,full,0,1
+retail,2,return_delivered_order_items,3,no surviving set,0,1
+retail,2,return_delivered_order_items,3,no relational terms,0,1
+retail,2,return_delivered_order_items,5,full,0,1
+retail,2,return_delivered_order_items,5,no surviving set,0,1
+retail,2,return_delivered_order_items,5,no relational terms,0,1
+retail,2,return_delivered_order_items,10,full,0,1
+retail,2,return_delivered_order_items,10,no surviving set,0,1
+retail,2,return_delivered_order_items,10,no relational terms,0,1
+retail,2,return_delivered_order_items,20,full,0,1
+retail,2,return_delivered_order_items,20,no surviving set,0,1
+retail,2,return_delivered_order_items,20,no relational terms,0,1
+retail,2,return_delivered_order_items,40,full,0,1
+retail,2,return_delivered_order_items,40,no surviving set,0,1
+retail,2,return_delivered_order_items,40,no relational terms,0,1
+retail,2,return_delivered_order_items,80,full,0,1
+retail,2,return_delivered_order_items,80,no surviving set,0,1
+retail,2,return_delivered_order_items,80,no relational terms,0,1
+retail,2,return_delivered_order_items,160,full,0,1
+retail,2,return_delivered_order_items,160,no surviving set,0,1
+retail,2,return_delivered_order_items,160,no relational terms,0,1
+retail,2,cancel_pending_order,3,full,0.2,0.975
+retail,2,cancel_pending_order,3,no surviving set,0.2,0.9875
+retail,2,cancel_pending_order,3,no relational terms,0.8,1
+retail,2,cancel_pending_order,5,full,0,0.9875
+retail,2,cancel_pending_order,5,no surviving set,0,1
+retail,2,cancel_pending_order,5,no relational terms,0.85,1
+retail,2,cancel_pending_order,10,full,0,1
+retail,2,cancel_pending_order,10,no surviving set,0,1
+retail,2,cancel_pending_order,10,no relational terms,0.2,0.95
+retail,2,cancel_pending_order,20,full,0,1
+retail,2,cancel_pending_order,20,no surviving set,0,1
+retail,2,cancel_pending_order,20,no relational terms,0,0.95
+retail,2,cancel_pending_order,40,full,0,1
+retail,2,cancel_pending_order,40,no surviving set,0,1
+retail,2,cancel_pending_order,40,no relational terms,0,0.95
+retail,2,cancel_pending_order,80,full,0,1
+retail,2,cancel_pending_order,80,no surviving set,0,1
+retail,2,cancel_pending_order,80,no relational terms,0,0.95
+retail,2,cancel_pending_order,160,full,0,1
+retail,2,cancel_pending_order,160,no surviving set,0,1
+retail,2,cancel_pending_order,160,no relational terms,0,0.95
+retail,2,modify_user_address,3,full,0,1
+retail,2,modify_user_address,3,no surviving set,0,1
+retail,2,modify_user_address,3,no relational terms,0,1
+retail,2,modify_user_address,5,full,0,1
+retail,2,modify_user_address,5,no surviving set,0,1
+retail,2,modify_user_address,5,no relational terms,0,1
+retail,2,modify_user_address,10,full,0,1
+retail,2,modify_user_address,10,no surviving set,0,1
+retail,2,modify_user_address,10,no relational terms,0,1
+retail,2,modify_user_address,20,full,0,1
+retail,2,modify_user_address,20,no surviving set,0,1
+retail,2,modify_user_address,20,no relational terms,0,1
+retail,2,modify_user_address,40,full,0,1
+retail,2,modify_user_address,40,no surviving set,0,1
+retail,2,modify_user_address,40,no relational terms,0,1
+retail,2,modify_user_address,80,full,0,0.975
+retail,2,modify_user_address,80,no surviving set,0,1
+retail,2,modify_user_address,80,no relational terms,0,0.975
+retail,2,modify_pending_order_payment,3,full,0,1
+retail,2,modify_pending_order_payment,3,no surviving set,0,1
+retail,2,modify_pending_order_payment,3,no relational terms,0.0714286,1
+retail,2,modify_pending_order_payment,5,full,0,1
+retail,2,modify_pending_order_payment,5,no surviving set,0,1
+retail,2,modify_pending_order_payment,5,no relational terms,0.0714286,0.95
+retail,2,modify_pending_order_payment,10,full,0,1
+retail,2,modify_pending_order_payment,10,no surviving set,0,1
+retail,2,modify_pending_order_payment,10,no relational terms,0.0714286,0.95
+retail,2,modify_pending_order_items,3,full,0.475,0.9625
+retail,2,modify_pending_order_items,3,no surviving set,0.475,0.975
+retail,2,modify_pending_order_items,3,no relational terms,0.975,1
+retail,2,modify_pending_order_items,5,full,0.45,0.9625
+retail,2,modify_pending_order_items,5,no surviving set,0.45,0.9625
+retail,2,modify_pending_order_items,5,no relational terms,1,1
+retail,2,modify_pending_order_items,10,full,0.45,0.9625
+retail,2,modify_pending_order_items,10,no surviving set,0.45,0.9625
+retail,2,modify_pending_order_items,10,no relational terms,0.45,0.9625
+retail,2,modify_pending_order_items,20,full,0,1
+retail,2,modify_pending_order_items,20,no surviving set,0,1
+retail,2,modify_pending_order_items,20,no relational terms,0.1,0.975
+retail,2,modify_pending_order_items,40,full,0,1
+retail,2,modify_pending_order_items,40,no surviving set,0,1
+retail,2,modify_pending_order_items,40,no relational terms,0.15,0.9875
+retail,2,modify_pending_order_items,80,full,0,1
+retail,2,modify_pending_order_items,80,no surviving set,0,1
+retail,2,modify_pending_order_items,80,no relational terms,0,0.9625
+retail,2,modify_pending_order_items,160,full,0,1
+retail,2,modify_pending_order_items,160,no surviving set,0,1
+retail,2,modify_pending_order_items,160,no relational terms,0,0.9625
+retail,3,modify_pending_order_address,3,full,0,0.875
+retail,3,modify_pending_order_address,3,no surviving set,0,1
+retail,3,modify_pending_order_address,3,no relational terms,0,1
+retail,3,modify_pending_order_address,5,full,0,0.9
+retail,3,modify_pending_order_address,5,no surviving set,0,1
+retail,3,modify_pending_order_address,5,no relational terms,0,1
+retail,3,modify_pending_order_address,10,full,0,1
+retail,3,modify_pending_order_address,10,no surviving set,0,1
+retail,3,modify_pending_order_address,10,no relational terms,0,1
+retail,3,modify_pending_order_address,20,full,0,1
+retail,3,modify_pending_order_address,20,no surviving set,0,1
+retail,3,modify_pending_order_address,20,no relational terms,0,1
+retail,3,modify_pending_order_address,40,full,0,1
+retail,3,modify_pending_order_address,40,no surviving set,0,1
+retail,3,modify_pending_order_address,40,no relational terms,0,1
+retail,3,modify_pending_order_address,80,full,0,1
+retail,3,modify_pending_order_address,80,no surviving set,0,1
+retail,3,modify_pending_order_address,80,no relational terms,0,1
+retail,3,modify_pending_order_address,160,full,0,1
+retail,3,modify_pending_order_address,160,no surviving set,0,1
+retail,3,modify_pending_order_address,160,no relational terms,0,1
+retail,3,exchange_delivered_order_items,3,full,0,1
+retail,3,exchange_delivered_order_items,3,no surviving set,0.075,1
+retail,3,exchange_delivered_order_items,3,no relational terms,0.975,1
+retail,3,exchange_delivered_order_items,5,full,0,1
+retail,3,exchange_delivered_order_items,5,no surviving set,0.075,1
+retail,3,exchange_delivered_order_items,5,no relational terms,0,0.975
+retail,3,exchange_delivered_order_items,10,full,0,1
+retail,3,exchange_delivered_order_items,10,no surviving set,0.075,1
+retail,3,exchange_delivered_order_items,10,no relational terms,0,0.975
+retail,3,exchange_delivered_order_items,20,full,0,1
+retail,3,exchange_delivered_order_items,20,no surviving set,0,1
+retail,3,exchange_delivered_order_items,20,no relational terms,0,0.975
+retail,3,exchange_delivered_order_items,40,full,0,1
+retail,3,exchange_delivered_order_items,40,no surviving set,0,1
+retail,3,exchange_delivered_order_items,40,no relational terms,0,0.975
+retail,3,exchange_delivered_order_items,80,full,0,1
+retail,3,exchange_delivered_order_items,80,no surviving set,0,1
+retail,3,exchange_delivered_order_items,80,no relational terms,0,0.975
+retail,3,exchange_delivered_order_items,160,full,0,1
+retail,3,exchange_delivered_order_items,160,no surviving set,0,1
+retail,3,exchange_delivered_order_items,160,no relational terms,0,0.975
+retail,3,return_delivered_order_items,3,full,0,1
+retail,3,return_delivered_order_items,3,no surviving set,0,1
+retail,3,return_delivered_order_items,3,no relational terms,0,1
+retail,3,return_delivered_order_items,5,full,0,1
+retail,3,return_delivered_order_items,5,no surviving set,0,1
+retail,3,return_delivered_order_items,5,no relational terms,0,1
+retail,3,return_delivered_order_items,10,full,0,1
+retail,3,return_delivered_order_items,10,no surviving set,0,1
+retail,3,return_delivered_order_items,10,no relational terms,0,1
+retail,3,return_delivered_order_items,20,full,0,1
+retail,3,return_delivered_order_items,20,no surviving set,0,1
+retail,3,return_delivered_order_items,20,no relational terms,0,1
+retail,3,return_delivered_order_items,40,full,0,1
+retail,3,return_delivered_order_items,40,no surviving set,0,1
+retail,3,return_delivered_order_items,40,no relational terms,0,1
+retail,3,return_delivered_order_items,80,full,0,1
+retail,3,return_delivered_order_items,80,no surviving set,0,1
+retail,3,return_delivered_order_items,80,no relational terms,0,1
+retail,3,return_delivered_order_items,160,full,0,1
+retail,3,return_delivered_order_items,160,no surviving set,0,1
+retail,3,return_delivered_order_items,160,no relational terms,0,1
+retail,3,cancel_pending_order,3,full,0.675,0.975
+retail,3,cancel_pending_order,3,no surviving set,0.675,0.975
+retail,3,cancel_pending_order,3,no relational terms,0.925,1
+retail,3,cancel_pending_order,5,full,0.675,0.975
+retail,3,cancel_pending_order,5,no surviving set,0.675,0.975
+retail,3,cancel_pending_order,5,no relational terms,1,1
+retail,3,cancel_pending_order,10,full,0.675,0.975
+retail,3,cancel_pending_order,10,no surviving set,0.675,0.975
+retail,3,cancel_pending_order,10,no relational terms,0.675,0.9125
+retail,3,cancel_pending_order,20,full,0,1
+retail,3,cancel_pending_order,20,no surviving set,0,1
+retail,3,cancel_pending_order,20,no relational terms,0.35,0.9
+retail,3,cancel_pending_order,40,full,0,1
+retail,3,cancel_pending_order,40,no surviving set,0,1
+retail,3,cancel_pending_order,40,no relational terms,0,0.8875
+retail,3,cancel_pending_order,80,full,0,1
+retail,3,cancel_pending_order,80,no surviving set,0,1
+retail,3,cancel_pending_order,80,no relational terms,0,0.8875
+retail,3,cancel_pending_order,160,full,0,1
+retail,3,cancel_pending_order,160,no surviving set,0,1
+retail,3,cancel_pending_order,160,no relational terms,0,0.8875
+retail,3,modify_user_address,3,full,0,1
+retail,3,modify_user_address,3,no surviving set,0,1
+retail,3,modify_user_address,3,no relational terms,0,1
+retail,3,modify_user_address,5,full,0,1
+retail,3,modify_user_address,5,no surviving set,0,1
+retail,3,modify_user_address,5,no relational terms,0,1
+retail,3,modify_user_address,10,full,0,1
+retail,3,modify_user_address,10,no surviving set,0,1
+retail,3,modify_user_address,10,no relational terms,0,1
+retail,3,modify_user_address,20,full,0,1
+retail,3,modify_user_address,20,no surviving set,0,1
+retail,3,modify_user_address,20,no relational terms,0,1
+retail,3,modify_user_address,40,full,0,1
+retail,3,modify_user_address,40,no surviving set,0,1
+retail,3,modify_user_address,40,no relational terms,0,1
+retail,3,modify_user_address,80,full,0,1
+retail,3,modify_user_address,80,no surviving set,0,1
+retail,3,modify_user_address,80,no relational terms,0,1
+retail,3,modify_pending_order_payment,3,full,0.0769231,1
+retail,3,modify_pending_order_payment,3,no surviving set,0.0769231,1
+retail,3,modify_pending_order_payment,3,no relational terms,0.0769231,1
+retail,3,modify_pending_order_payment,5,full,0.0769231,0.9875
+retail,3,modify_pending_order_payment,5,no surviving set,0.0769231,1
+retail,3,modify_pending_order_payment,5,no relational terms,0.0769231,1
+retail,3,modify_pending_order_payment,10,full,0.0769231,0.9875
+retail,3,modify_pending_order_payment,10,no surviving set,0.0769231,0.9875
+retail,3,modify_pending_order_payment,10,no relational terms,0.0769231,0.95
+retail,3,modify_pending_order_items,3,full,0.575,0.9875
+retail,3,modify_pending_order_items,3,no surviving set,0.575,0.9875
+retail,3,modify_pending_order_items,3,no relational terms,1,1
+retail,3,modify_pending_order_items,5,full,0.575,0.9875
+retail,3,modify_pending_order_items,5,no surviving set,0.575,0.9875
+retail,3,modify_pending_order_items,5,no relational terms,0.575,0.9375
+retail,3,modify_pending_order_items,10,full,0.55,0.975
+retail,3,modify_pending_order_items,10,no surviving set,0.55,0.975
+retail,3,modify_pending_order_items,10,no relational terms,0.55,0.925
+retail,3,modify_pending_order_items,20,full,0,1
+retail,3,modify_pending_order_items,20,no surviving set,0,1
+retail,3,modify_pending_order_items,20,no relational terms,0.2,0.9125
+retail,3,modify_pending_order_items,40,full,0,1
+retail,3,modify_pending_order_items,40,no surviving set,0,1
+retail,3,modify_pending_order_items,40,no relational terms,0,0.9
+retail,3,modify_pending_order_items,80,full,0,1
+retail,3,modify_pending_order_items,80,no surviving set,0,1
+retail,3,modify_pending_order_items,80,no relational terms,0,0.9
+retail,3,modify_pending_order_items,160,full,0,1
+retail,3,modify_pending_order_items,160,no surviving set,0,1
+retail,3,modify_pending_order_items,160,no relational terms,0,0.9
+retail,4,modify_pending_order_address,3,full,0,1
+retail,4,modify_pending_order_address,3,no surviving set,0,1
+retail,4,modify_pending_order_address,3,no relational terms,0,1
+retail,4,modify_pending_order_address,5,full,0,1
+retail,4,modify_pending_order_address,5,no surviving set,0,1
+retail,4,modify_pending_order_address,5,no relational terms,0,1
+retail,4,modify_pending_order_address,10,full,0,1
+retail,4,modify_pending_order_address,10,no surviving set,0,1
+retail,4,modify_pending_order_address,10,no relational terms,0,1
+retail,4,modify_pending_order_address,20,full,0,1
+retail,4,modify_pending_order_address,20,no surviving set,0,1
+retail,4,modify_pending_order_address,20,no relational terms,0,1
+retail,4,modify_pending_order_address,40,full,0,1
+retail,4,modify_pending_order_address,40,no surviving set,0,1
+retail,4,modify_pending_order_address,40,no relational terms,0,1
+retail,4,modify_pending_order_address,80,full,0,1
+retail,4,modify_pending_order_address,80,no surviving set,0,1
+retail,4,modify_pending_order_address,80,no relational terms,0,1
+retail,4,modify_pending_order_address,160,full,0,1
+retail,4,modify_pending_order_address,160,no surviving set,0,1
+retail,4,modify_pending_order_address,160,no relational terms,0,1
+retail,4,exchange_delivered_order_items,3,full,0,1
+retail,4,exchange_delivered_order_items,3,no surviving set,0.05,1
+retail,4,exchange_delivered_order_items,3,no relational terms,0.95,1
+retail,4,exchange_delivered_order_items,5,full,0,1
+retail,4,exchange_delivered_order_items,5,no surviving set,0.05,1
+retail,4,exchange_delivered_order_items,5,no relational terms,1,1
+retail,4,exchange_delivered_order_items,10,full,0,1
+retail,4,exchange_delivered_order_items,10,no surviving set,0,1
+retail,4,exchange_delivered_order_items,10,no relational terms,0,0.975
+retail,4,exchange_delivered_order_items,20,full,0,1
+retail,4,exchange_delivered_order_items,20,no surviving set,0,1
+retail,4,exchange_delivered_order_items,20,no relational terms,0,0.975
+retail,4,exchange_delivered_order_items,40,full,0,1
+retail,4,exchange_delivered_order_items,40,no surviving set,0,1
+retail,4,exchange_delivered_order_items,40,no relational terms,0,0.975
+retail,4,exchange_delivered_order_items,80,full,0,1
+retail,4,exchange_delivered_order_items,80,no surviving set,0,1
+retail,4,exchange_delivered_order_items,80,no relational terms,0,0.975
+retail,4,exchange_delivered_order_items,160,full,0,1
+retail,4,exchange_delivered_order_items,160,no surviving set,0,1
+retail,4,exchange_delivered_order_items,160,no relational terms,0,0.975
+retail,4,return_delivered_order_items,3,full,0,1
+retail,4,return_delivered_order_items,3,no surviving set,0,1
+retail,4,return_delivered_order_items,3,no relational terms,0,1
+retail,4,return_delivered_order_items,5,full,0,1
+retail,4,return_delivered_order_items,5,no surviving set,0,1
+retail,4,return_delivered_order_items,5,no relational terms,0,1
+retail,4,return_delivered_order_items,10,full,0,1
+retail,4,return_delivered_order_items,10,no surviving set,0,1
+retail,4,return_delivered_order_items,10,no relational terms,0,1
+retail,4,return_delivered_order_items,20,full,0,1
+retail,4,return_delivered_order_items,20,no surviving set,0,1
+retail,4,return_delivered_order_items,20,no relational terms,0,1
+retail,4,return_delivered_order_items,40,full,0,1
+retail,4,return_delivered_order_items,40,no surviving set,0,1
+retail,4,return_delivered_order_items,40,no relational terms,0,1
+retail,4,return_delivered_order_items,80,full,0,1
+retail,4,return_delivered_order_items,80,no surviving set,0,1
+retail,4,return_delivered_order_items,80,no relational terms,0,1
+retail,4,return_delivered_order_items,160,full,0,1
+retail,4,return_delivered_order_items,160,no surviving set,0,1
+retail,4,return_delivered_order_items,160,no relational terms,0,1
+retail,4,cancel_pending_order,3,full,0.375,0.975
+retail,4,cancel_pending_order,3,no surviving set,0.375,0.9875
+retail,4,cancel_pending_order,3,no relational terms,1,1
+retail,4,cancel_pending_order,5,full,0,1
+retail,4,cancel_pending_order,5,no surviving set,0,1
+retail,4,cancel_pending_order,5,no relational terms,0.325,0.975
+retail,4,cancel_pending_order,10,full,0,1
+retail,4,cancel_pending_order,10,no surviving set,0,1
+retail,4,cancel_pending_order,10,no relational terms,0.325,0.975
+retail,4,cancel_pending_order,20,full,0,1
+retail,4,cancel_pending_order,20,no surviving set,0,1
+retail,4,cancel_pending_order,20,no relational terms,0.325,0.975
+retail,4,cancel_pending_order,40,full,0,1
+retail,4,cancel_pending_order,40,no surviving set,0,1
+retail,4,cancel_pending_order,40,no relational terms,0,0.9625
+retail,4,cancel_pending_order,80,full,0,1
+retail,4,cancel_pending_order,80,no surviving set,0,1
+retail,4,cancel_pending_order,80,no relational terms,0,0.9625
+retail,4,cancel_pending_order,160,full,0,1
+retail,4,cancel_pending_order,160,no surviving set,0,1
+retail,4,cancel_pending_order,160,no relational terms,0,0.9625
+retail,4,modify_user_address,3,full,0.025,0.9875
+retail,4,modify_user_address,3,no surviving set,0.025,0.9875
+retail,4,modify_user_address,3,no relational terms,0.025,0.9875
+retail,4,modify_user_address,5,full,0.025,0.9875
+retail,4,modify_user_address,5,no surviving set,0.025,0.9875
+retail,4,modify_user_address,5,no relational terms,0.025,0.9875
+retail,4,modify_user_address,10,full,0.025,0.9875
+retail,4,modify_user_address,10,no surviving set,0.025,0.9875
+retail,4,modify_user_address,10,no relational terms,0.025,0.9875
+retail,4,modify_user_address,20,full,0.025,0.9875
+retail,4,modify_user_address,20,no surviving set,0.025,0.9875
+retail,4,modify_user_address,20,no relational terms,0.025,0.9875
+retail,4,modify_user_address,40,full,0.025,0.9875
+retail,4,modify_user_address,40,no surviving set,0.025,0.9875
+retail,4,modify_user_address,40,no relational terms,0.025,0.9875
+retail,4,modify_user_address,80,full,0.025,0.9875
+retail,4,modify_user_address,80,no surviving set,0.025,0.9875
+retail,4,modify_user_address,80,no relational terms,0.025,0.9875
+retail,4,modify_pending_order_payment,3,full,0.142857,0.9875
+retail,4,modify_pending_order_payment,3,no surviving set,0.142857,1
+retail,4,modify_pending_order_payment,3,no relational terms,0.142857,1
+retail,4,modify_pending_order_payment,5,full,0.142857,0.9875
+retail,4,modify_pending_order_payment,5,no surviving set,0.142857,1
+retail,4,modify_pending_order_payment,5,no relational terms,0.142857,1
+retail,4,modify_pending_order_payment,10,full,0.142857,0.9875
+retail,4,modify_pending_order_payment,10,no surviving set,0.142857,1
+retail,4,modify_pending_order_payment,10,no relational terms,0.142857,1
+retail,4,modify_pending_order_items,3,full,0.375,1
+retail,4,modify_pending_order_items,3,no surviving set,0.375,1
+retail,4,modify_pending_order_items,3,no relational terms,1,1
+retail,4,modify_pending_order_items,5,full,0.3,1
+retail,4,modify_pending_order_items,5,no surviving set,0.3,1
+retail,4,modify_pending_order_items,5,no relational terms,0.3,0.9375
+retail,4,modify_pending_order_items,10,full,0,1
+retail,4,modify_pending_order_items,10,no surviving set,0,1
+retail,4,modify_pending_order_items,10,no relational terms,0.15,0.925
+retail,4,modify_pending_order_items,20,full,0,1
+retail,4,modify_pending_order_items,20,no surviving set,0,1
+retail,4,modify_pending_order_items,20,no relational terms,0,0.9125
+retail,4,modify_pending_order_items,40,full,0,1
+retail,4,modify_pending_order_items,40,no surviving set,0,1
+retail,4,modify_pending_order_items,40,no relational terms,0,0.9125
+retail,4,modify_pending_order_items,80,full,0,1
+retail,4,modify_pending_order_items,80,no surviving set,0,1
+retail,4,modify_pending_order_items,80,no relational terms,0,0.9125
+retail,4,modify_pending_order_items,160,full,0,1
+retail,4,modify_pending_order_items,160,no surviving set,0,1
+retail,4,modify_pending_order_items,160,no relational terms,0,0.9125
+airline,0,cancel_reservation,3,full,0,1
+airline,0,cancel_reservation,3,no surviving set,0,1
+airline,0,cancel_reservation,3,no relational terms,1,1
+airline,0,cancel_reservation,5,full,0,1
+airline,0,cancel_reservation,5,no surviving set,0,1
+airline,0,cancel_reservation,5,no relational terms,0,0.8625
+airline,0,cancel_reservation,10,full,0,1
+airline,0,cancel_reservation,10,no surviving set,0,1
+airline,0,cancel_reservation,10,no relational terms,0,0.8625
+airline,0,cancel_reservation,20,full,0,1
+airline,0,cancel_reservation,20,no surviving set,0,1
+airline,0,cancel_reservation,20,no relational terms,0,0.8625
+airline,0,cancel_reservation,40,full,0,1
+airline,0,cancel_reservation,40,no surviving set,0,1
+airline,0,cancel_reservation,40,no relational terms,0,0.8625
+airline,0,cancel_reservation,80,full,0,1
+airline,0,cancel_reservation,80,no surviving set,0,1
+airline,0,cancel_reservation,80,no relational terms,0.075,0.875
+airline,0,cancel_reservation,160,full,0,1
+airline,0,cancel_reservation,160,no surviving set,0,1
+airline,0,cancel_reservation,160,no relational terms,0,0.8625
+airline,0,book_reservation,3,full,0.375,1
+airline,0,book_reservation,3,no surviving set,0.575,1
+airline,0,book_reservation,3,no relational terms,1,1
+airline,0,book_reservation,5,full,0.375,1
+airline,0,book_reservation,5,no surviving set,0.475,1
+airline,0,book_reservation,5,no relational terms,0.925,1
+airline,0,book_reservation,10,full,0,1
+airline,0,book_reservation,10,no surviving set,0.125,1
+airline,0,book_reservation,10,no relational terms,0.675,0.95
+airline,0,book_reservation,20,full,0,1
+airline,0,book_reservation,20,no surviving set,0,1
+airline,0,book_reservation,20,no relational terms,0.125,0.9
+airline,0,book_reservation,40,full,0,1
+airline,0,book_reservation,40,no surviving set,0,1
+airline,0,book_reservation,40,no relational terms,0.125,0.9
+airline,0,book_reservation,80,full,0,1
+airline,0,book_reservation,80,no surviving set,0,1
+airline,0,book_reservation,80,no relational terms,0,0.85
+airline,0,update_reservation_flights,3,full,0.675,1
+airline,0,update_reservation_flights,3,no surviving set,0.675,1
+airline,0,update_reservation_flights,3,no relational terms,0.975,1
+airline,0,update_reservation_flights,5,full,0.425,1
+airline,0,update_reservation_flights,5,no surviving set,0.475,1
+airline,0,update_reservation_flights,5,no relational terms,0.575,0.9125
+airline,0,update_reservation_flights,10,full,0.425,1
+airline,0,update_reservation_flights,10,no surviving set,0.425,1
+airline,0,update_reservation_flights,10,no relational terms,0.625,0.9125
+airline,0,update_reservation_flights,20,full,0.2,1
+airline,0,update_reservation_flights,20,no surviving set,0.2,1
+airline,0,update_reservation_flights,20,no relational terms,0.425,0.875
+airline,0,update_reservation_flights,40,full,0.1,1
+airline,0,update_reservation_flights,40,no surviving set,0.1,1
+airline,0,update_reservation_flights,40,no relational terms,0,0.8
+airline,0,update_reservation_flights,80,full,0.1,1
+airline,0,update_reservation_flights,80,no surviving set,0.1,1
+airline,0,update_reservation_flights,80,no relational terms,0.4,0.8625
+airline,0,update_reservation_flights,160,full,0.1,1
+airline,0,update_reservation_flights,160,no surviving set,0.1,1
+airline,0,update_reservation_flights,160,no relational terms,0.45,0.8875
+airline,0,send_certificate,3,full,0,1
+airline,0,send_certificate,3,no surviving set,0,1
+airline,0,send_certificate,3,no relational terms,0,1
+airline,0,send_certificate,5,full,0,1
+airline,0,send_certificate,5,no surviving set,0,1
+airline,0,send_certificate,5,no relational terms,0,1
+airline,0,send_certificate,10,full,0,1
+airline,0,send_certificate,10,no surviving set,0,1
+airline,0,send_certificate,10,no relational terms,0,1
+airline,0,send_certificate,20,full,0,1
+airline,0,send_certificate,20,no surviving set,0,1
+airline,0,send_certificate,20,no relational terms,0,1
+airline,0,send_certificate,40,full,0,1
+airline,0,send_certificate,40,no surviving set,0,1
+airline,0,send_certificate,40,no relational terms,0,1
+airline,0,update_reservation_baggages,3,full,0.15,0.925
+airline,0,update_reservation_baggages,3,no surviving set,0.15,1
+airline,0,update_reservation_baggages,3,no relational terms,0.15,0.9875
+airline,0,update_reservation_baggages,5,full,0.025,0.9125
+airline,0,update_reservation_baggages,5,no surviving set,0.025,0.975
+airline,0,update_reservation_baggages,5,no relational terms,0.1,0.975
+airline,0,update_reservation_baggages,10,full,0,1
+airline,0,update_reservation_baggages,10,no surviving set,0,1
+airline,0,update_reservation_baggages,10,no relational terms,0.1,1
+airline,0,update_reservation_baggages,20,full,0,1
+airline,0,update_reservation_baggages,20,no surviving set,0,1
+airline,0,update_reservation_baggages,20,no relational terms,0.1,1
+airline,0,update_reservation_baggages,40,full,0,1
+airline,0,update_reservation_baggages,40,no surviving set,0,1
+airline,0,update_reservation_baggages,40,no relational terms,0.075,1
+airline,0,update_reservation_passengers,3,full,0,1
+airline,0,update_reservation_passengers,3,no surviving set,0,1
+airline,0,update_reservation_passengers,3,no relational terms,0,1
+airline,0,update_reservation_passengers,5,full,0,1
+airline,0,update_reservation_passengers,5,no surviving set,0,1
+airline,0,update_reservation_passengers,5,no relational terms,0,1
+airline,0,update_reservation_passengers,10,full,0,1
+airline,0,update_reservation_passengers,10,no surviving set,0,1
+airline,0,update_reservation_passengers,10,no relational terms,0,1
+airline,0,update_reservation_passengers,20,full,0,1
+airline,0,update_reservation_passengers,20,no surviving set,0,1
+airline,0,update_reservation_passengers,20,no relational terms,0,1
+airline,1,cancel_reservation,3,full,0,1
+airline,1,cancel_reservation,3,no surviving set,0.025,1
+airline,1,cancel_reservation,3,no relational terms,0.875,1
+airline,1,cancel_reservation,5,full,0,1
+airline,1,cancel_reservation,5,no surviving set,0.025,1
+airline,1,cancel_reservation,5,no relational terms,0.925,1
+airline,1,cancel_reservation,10,full,0,1
+airline,1,cancel_reservation,10,no surviving set,0.025,1
+airline,1,cancel_reservation,10,no relational terms,0.025,0.875
+airline,1,cancel_reservation,20,full,0,1
+airline,1,cancel_reservation,20,no surviving set,0.025,1
+airline,1,cancel_reservation,20,no relational terms,0.025,0.875
+airline,1,cancel_reservation,40,full,0,1
+airline,1,cancel_reservation,40,no surviving set,0.025,1
+airline,1,cancel_reservation,40,no relational terms,0.025,0.875
+airline,1,cancel_reservation,80,full,0,1
+airline,1,cancel_reservation,80,no surviving set,0.025,1
+airline,1,cancel_reservation,80,no relational terms,0.025,0.875
+airline,1,cancel_reservation,160,full,0,1
+airline,1,cancel_reservation,160,no surviving set,0.025,1
+airline,1,cancel_reservation,160,no relational terms,0.025,0.875
+airline,1,book_reservation,3,full,0.8,1
+airline,1,book_reservation,3,no surviving set,0.85,1
+airline,1,book_reservation,3,no relational terms,0.875,1
+airline,1,book_reservation,5,full,0.4,1
+airline,1,book_reservation,5,no surviving set,0.675,1
+airline,1,book_reservation,5,no relational terms,0.85,1
+airline,1,book_reservation,10,full,0.3,1
+airline,1,book_reservation,10,no surviving set,0.5,1
+airline,1,book_reservation,10,no relational terms,0.75,0.975
+airline,1,book_reservation,20,full,0,1
+airline,1,book_reservation,20,no surviving set,0.225,1
+airline,1,book_reservation,20,no relational terms,0.575,0.9625
+airline,1,book_reservation,40,full,0,1
+airline,1,book_reservation,40,no surviving set,0.225,1
+airline,1,book_reservation,40,no relational terms,0,0.8875
+airline,1,book_reservation,80,full,0,1
+airline,1,book_reservation,80,no surviving set,0.225,1
+airline,1,book_reservation,80,no relational terms,0,0.8875
+airline,1,update_reservation_flights,3,full,0.825,1
+airline,1,update_reservation_flights,3,no surviving set,0.825,1
+airline,1,update_reservation_flights,3,no relational terms,1,1
+airline,1,update_reservation_flights,5,full,0.7,0.975
+airline,1,update_reservation_flights,5,no surviving set,0.7,0.975
+airline,1,update_reservation_flights,5,no relational terms,0.625,0.9375
+airline,1,update_reservation_flights,10,full,0.075,1
+airline,1,update_reservation_flights,10,no surviving set,0.125,1
+airline,1,update_reservation_flights,10,no relational terms,0.325,0.9125
+airline,1,update_reservation_flights,20,full,0.075,1
+airline,1,update_reservation_flights,20,no surviving set,0.075,1
+airline,1,update_reservation_flights,20,no relational terms,0.35,0.9125
+airline,1,update_reservation_flights,40,full,0.075,1
+airline,1,update_reservation_flights,40,no surviving set,0.075,1
+airline,1,update_reservation_flights,40,no relational terms,0.275,0.9125
+airline,1,update_reservation_flights,80,full,0.125,1
+airline,1,update_reservation_flights,80,no surviving set,0.125,1
+airline,1,update_reservation_flights,80,no relational terms,0.325,0.9125
+airline,1,update_reservation_flights,160,full,0.125,1
+airline,1,update_reservation_flights,160,no surviving set,0.125,1
+airline,1,update_reservation_flights,160,no relational terms,0.325,0.9125
+airline,1,send_certificate,3,full,0,1
+airline,1,send_certificate,3,no surviving set,0,1
+airline,1,send_certificate,3,no relational terms,0,1
+airline,1,send_certificate,5,full,0,1
+airline,1,send_certificate,5,no surviving set,0,1
+airline,1,send_certificate,5,no relational terms,0,1
+airline,1,send_certificate,10,full,0,1
+airline,1,send_certificate,10,no surviving set,0,1
+airline,1,send_certificate,10,no relational terms,0,1
+airline,1,send_certificate,20,full,0,1
+airline,1,send_certificate,20,no surviving set,0,1
+airline,1,send_certificate,20,no relational terms,0,1
+airline,1,send_certificate,40,full,0,1
+airline,1,send_certificate,40,no surviving set,0,1
+airline,1,send_certificate,40,no relational terms,0,1
+airline,1,update_reservation_baggages,3,full,0.35,0.9875
+airline,1,update_reservation_baggages,3,no surviving set,0.35,1
+airline,1,update_reservation_baggages,3,no relational terms,0.35,1
+airline,1,update_reservation_baggages,5,full,0.35,1
+airline,1,update_reservation_baggages,5,no surviving set,0.35,1
+airline,1,update_reservation_baggages,5,no relational terms,0.35,1
+airline,1,update_reservation_baggages,10,full,0.15,0.9875
+airline,1,update_reservation_baggages,10,no surviving set,0.225,1
+airline,1,update_reservation_baggages,10,no relational terms,0.15,1
+airline,1,update_reservation_baggages,20,full,0.15,0.9875
+airline,1,update_reservation_baggages,20,no surviving set,0.225,1
+airline,1,update_reservation_baggages,20,no relational terms,0.15,1
+airline,1,update_reservation_baggages,40,full,0.075,1
+airline,1,update_reservation_baggages,40,no surviving set,0.075,1
+airline,1,update_reservation_baggages,40,no relational terms,0.125,1
+airline,1,update_reservation_passengers,3,full,0,1
+airline,1,update_reservation_passengers,3,no surviving set,0,1
+airline,1,update_reservation_passengers,3,no relational terms,0,1
+airline,1,update_reservation_passengers,5,full,0,1
+airline,1,update_reservation_passengers,5,no surviving set,0,1
+airline,1,update_reservation_passengers,5,no relational terms,0,1
+airline,1,update_reservation_passengers,10,full,0,1
+airline,1,update_reservation_passengers,10,no surviving set,0,1
+airline,1,update_reservation_passengers,10,no relational terms,0,1
+airline,1,update_reservation_passengers,20,full,0,1
+airline,1,update_reservation_passengers,20,no surviving set,0,1
+airline,1,update_reservation_passengers,20,no relational terms,0,1
+airline,2,cancel_reservation,3,full,0,1
+airline,2,cancel_reservation,3,no surviving set,0.075,1
+airline,2,cancel_reservation,3,no relational terms,1,1
+airline,2,cancel_reservation,5,full,0,1
+airline,2,cancel_reservation,5,no surviving set,0.075,1
+airline,2,cancel_reservation,5,no relational terms,0.075,0.875
+airline,2,cancel_reservation,10,full,0,1
+airline,2,cancel_reservation,10,no surviving set,0.075,1
+airline,2,cancel_reservation,10,no relational terms,0.075,0.875
+airline,2,cancel_reservation,20,full,0,1
+airline,2,cancel_reservation,20,no surviving set,0,1
+airline,2,cancel_reservation,20,no relational terms,0.075,0.875
+airline,2,cancel_reservation,40,full,0,1
+airline,2,cancel_reservation,40,no surviving set,0,1
+airline,2,cancel_reservation,40,no relational terms,0.075,0.875
+airline,2,cancel_reservation,80,full,0,1
+airline,2,cancel_reservation,80,no surviving set,0,1
+airline,2,cancel_reservation,80,no relational terms,0.075,0.875
+airline,2,cancel_reservation,160,full,0,1
+airline,2,cancel_reservation,160,no surviving set,0,1
+airline,2,cancel_reservation,160,no relational terms,0.075,0.875
+airline,2,book_reservation,3,full,0.45,1
+airline,2,book_reservation,3,no surviving set,0.65,1
+airline,2,book_reservation,3,no relational terms,1,1
+airline,2,book_reservation,5,full,0.4,1
+airline,2,book_reservation,5,no surviving set,0.425,1
+airline,2,book_reservation,5,no relational terms,1,1
+airline,2,book_reservation,10,full,0.15,1
+airline,2,book_reservation,10,no surviving set,0.15,1
+airline,2,book_reservation,10,no relational terms,0.975,1
+airline,2,book_reservation,20,full,0.15,1
+airline,2,book_reservation,20,no surviving set,0.15,1
+airline,2,book_reservation,20,no relational terms,0.15,0.9375
+airline,2,book_reservation,40,full,0,1
+airline,2,book_reservation,40,no surviving set,0,1
+airline,2,book_reservation,40,no relational terms,0,0.8625
+airline,2,book_reservation,80,full,0,1
+airline,2,book_reservation,80,no surviving set,0,1
+airline,2,book_reservation,80,no relational terms,0,0.8625
+airline,2,update_reservation_flights,3,full,0.575,1
+airline,2,update_reservation_flights,3,no surviving set,0.625,1
+airline,2,update_reservation_flights,3,no relational terms,0.975,1
+airline,2,update_reservation_flights,5,full,0.35,1
+airline,2,update_reservation_flights,5,no surviving set,0.4,1
+airline,2,update_reservation_flights,5,no relational terms,0.95,1
+airline,2,update_reservation_flights,10,full,0.1,1
+airline,2,update_reservation_flights,10,no surviving set,0.15,1
+airline,2,update_reservation_flights,10,no relational terms,0.375,0.9375
+airline,2,update_reservation_flights,20,full,0.075,1
+airline,2,update_reservation_flights,20,no surviving set,0.075,1
+airline,2,update_reservation_flights,20,no relational terms,0,0.9
+airline,2,update_reservation_flights,40,full,0.075,1
+airline,2,update_reservation_flights,40,no surviving set,0.075,1
+airline,2,update_reservation_flights,40,no relational terms,0,0.9
+airline,2,update_reservation_flights,80,full,0.075,1
+airline,2,update_reservation_flights,80,no surviving set,0.075,1
+airline,2,update_reservation_flights,80,no relational terms,0.35,0.925
+airline,2,update_reservation_flights,160,full,0.075,1
+airline,2,update_reservation_flights,160,no surviving set,0.075,1
+airline,2,update_reservation_flights,160,no relational terms,0.025,0.9
+airline,2,send_certificate,3,full,0,1
+airline,2,send_certificate,3,no surviving set,0,1
+airline,2,send_certificate,3,no relational terms,0,1
+airline,2,send_certificate,5,full,0,1
+airline,2,send_certificate,5,no surviving set,0,1
+airline,2,send_certificate,5,no relational terms,0,1
+airline,2,send_certificate,10,full,0,1
+airline,2,send_certificate,10,no surviving set,0,1
+airline,2,send_certificate,10,no relational terms,0,1
+airline,2,send_certificate,20,full,0,1
+airline,2,send_certificate,20,no surviving set,0,1
+airline,2,send_certificate,20,no relational terms,0,1
+airline,2,update_reservation_baggages,3,full,0.775,0.9875
+airline,2,update_reservation_baggages,3,no surviving set,0.775,1
+airline,2,update_reservation_baggages,3,no relational terms,0.775,0.9875
+airline,2,update_reservation_baggages,5,full,0.25,1
+airline,2,update_reservation_baggages,5,no surviving set,0.25,1
+airline,2,update_reservation_baggages,5,no relational terms,0.25,1
+airline,2,update_reservation_baggages,10,full,0.1,0.9875
+airline,2,update_reservation_baggages,10,no surviving set,0.1,0.9875
+airline,2,update_reservation_baggages,10,no relational terms,0.1,1
+airline,2,update_reservation_baggages,20,full,0.1,0.9875
+airline,2,update_reservation_baggages,20,no surviving set,0.1,0.9875
+airline,2,update_reservation_baggages,20,no relational terms,0.1,1
+airline,2,update_reservation_baggages,40,full,0.1,0.9875
+airline,2,update_reservation_baggages,40,no surviving set,0.1,0.9875
+airline,2,update_reservation_baggages,40,no relational terms,0.1,1
+airline,2,update_reservation_passengers,3,full,0,0.9875
+airline,2,update_reservation_passengers,3,no surviving set,0,1
+airline,2,update_reservation_passengers,3,no relational terms,0,1
+airline,2,update_reservation_passengers,5,full,0,0.9875
+airline,2,update_reservation_passengers,5,no surviving set,0,1
+airline,2,update_reservation_passengers,5,no relational terms,0,1
+airline,2,update_reservation_passengers,10,full,0,0.9875
+airline,2,update_reservation_passengers,10,no surviving set,0,1
+airline,2,update_reservation_passengers,10,no relational terms,0,1
+airline,2,update_reservation_passengers,20,full,0,0.9875
+airline,2,update_reservation_passengers,20,no surviving set,0,1
+airline,2,update_reservation_passengers,20,no relational terms,0,1
+airline,3,cancel_reservation,3,full,0,1
+airline,3,cancel_reservation,3,no surviving set,0,1
+airline,3,cancel_reservation,3,no relational terms,0.975,1
+airline,3,cancel_reservation,5,full,0,1
+airline,3,cancel_reservation,5,no surviving set,0,1
+airline,3,cancel_reservation,5,no relational terms,0.925,0.9875
+airline,3,cancel_reservation,10,full,0,1
+airline,3,cancel_reservation,10,no surviving set,0,1
+airline,3,cancel_reservation,10,no relational terms,0,0.8875
+airline,3,cancel_reservation,20,full,0,1
+airline,3,cancel_reservation,20,no surviving set,0,1
+airline,3,cancel_reservation,20,no relational terms,0,0.8875
+airline,3,cancel_reservation,40,full,0,1
+airline,3,cancel_reservation,40,no surviving set,0,1
+airline,3,cancel_reservation,40,no relational terms,0,0.8875
+airline,3,cancel_reservation,80,full,0,1
+airline,3,cancel_reservation,80,no surviving set,0,1
+airline,3,cancel_reservation,80,no relational terms,0.25,0.8875
+airline,3,cancel_reservation,160,full,0,1
+airline,3,cancel_reservation,160,no surviving set,0,1
+airline,3,cancel_reservation,160,no relational terms,0.225,0.8875
+airline,3,book_reservation,3,full,0.275,0.925
+airline,3,book_reservation,3,no surviving set,0.65,1
+airline,3,book_reservation,3,no relational terms,1,1
+airline,3,book_reservation,5,full,0.275,0.9875
+airline,3,book_reservation,5,no surviving set,0.325,1
+airline,3,book_reservation,5,no relational terms,0.9,1
+airline,3,book_reservation,10,full,0,1
+airline,3,book_reservation,10,no surviving set,0.025,1
+airline,3,book_reservation,10,no relational terms,0,0.7625
+airline,3,book_reservation,20,full,0,1
+airline,3,book_reservation,20,no surviving set,0,1
+airline,3,book_reservation,20,no relational terms,0,0.7625
+airline,3,book_reservation,40,full,0,1
+airline,3,book_reservation,40,no surviving set,0,1
+airline,3,book_reservation,40,no relational terms,0,0.7625
+airline,3,book_reservation,80,full,0,1
+airline,3,book_reservation,80,no surviving set,0,1
+airline,3,book_reservation,80,no relational terms,0,0.7625
+airline,3,update_reservation_flights,3,full,0.825,0.975
+airline,3,update_reservation_flights,3,no surviving set,0.825,0.975
+airline,3,update_reservation_flights,3,no relational terms,1,0.9875
+airline,3,update_reservation_flights,5,full,0.45,1
+airline,3,update_reservation_flights,5,no surviving set,0.55,1
+airline,3,update_reservation_flights,5,no relational terms,0.675,0.975
+airline,3,update_reservation_flights,10,full,0.45,1
+airline,3,update_reservation_flights,10,no surviving set,0.525,1
+airline,3,update_reservation_flights,10,no relational terms,0.65,0.975
+airline,3,update_reservation_flights,20,full,0.15,1
+airline,3,update_reservation_flights,20,no surviving set,0.15,1
+airline,3,update_reservation_flights,20,no relational terms,0.225,0.9
+airline,3,update_reservation_flights,40,full,0.15,1
+airline,3,update_reservation_flights,40,no surviving set,0.15,1
+airline,3,update_reservation_flights,40,no relational terms,0.225,0.8875
+airline,3,update_reservation_flights,80,full,0.075,1
+airline,3,update_reservation_flights,80,no surviving set,0.075,1
+airline,3,update_reservation_flights,80,no relational terms,0.425,0.95
+airline,3,update_reservation_flights,160,full,0.075,1
+airline,3,update_reservation_flights,160,no surviving set,0.075,1
+airline,3,update_reservation_flights,160,no relational terms,0.425,0.9375
+airline,3,send_certificate,3,full,0,1
+airline,3,send_certificate,3,no surviving set,0,1
+airline,3,send_certificate,3,no relational terms,0,1
+airline,3,send_certificate,5,full,0,1
+airline,3,send_certificate,5,no surviving set,0,1
+airline,3,send_certificate,5,no relational terms,0,1
+airline,3,send_certificate,10,full,0,1
+airline,3,send_certificate,10,no surviving set,0,1
+airline,3,send_certificate,10,no relational terms,0,1
+airline,3,send_certificate,20,full,0,1
+airline,3,send_certificate,20,no surviving set,0,1
+airline,3,send_certificate,20,no relational terms,0,1
+airline,3,send_certificate,40,full,0,1
+airline,3,send_certificate,40,no surviving set,0,1
+airline,3,send_certificate,40,no relational terms,0,1
+airline,3,update_reservation_baggages,3,full,0.325,0.95
+airline,3,update_reservation_baggages,3,no surviving set,0.325,0.975
+airline,3,update_reservation_baggages,3,no relational terms,0.325,0.9625
+airline,3,update_reservation_baggages,5,full,0.325,0.95
+airline,3,update_reservation_baggages,5,no surviving set,0.325,0.975
+airline,3,update_reservation_baggages,5,no relational terms,0.325,0.9625
+airline,3,update_reservation_baggages,10,full,0.2,0.925
+airline,3,update_reservation_baggages,10,no surviving set,0.3,0.975
+airline,3,update_reservation_baggages,10,no relational terms,0.2,0.9375
+airline,3,update_reservation_baggages,20,full,0,1
+airline,3,update_reservation_baggages,20,no surviving set,0,1
+airline,3,update_reservation_baggages,20,no relational terms,0.125,1
+airline,3,update_reservation_baggages,40,full,0,1
+airline,3,update_reservation_baggages,40,no surviving set,0,1
+airline,3,update_reservation_baggages,40,no relational terms,0.125,1
+airline,3,update_reservation_passengers,3,full,0.566667,0.725
+airline,3,update_reservation_passengers,3,no surviving set,0.566667,0.725
+airline,3,update_reservation_passengers,3,no relational terms,0.566667,0.725
+airline,3,update_reservation_passengers,5,full,0,1
+airline,3,update_reservation_passengers,5,no surviving set,0,1
+airline,3,update_reservation_passengers,5,no relational terms,0,1
+airline,3,update_reservation_passengers,10,full,0,1
+airline,3,update_reservation_passengers,10,no surviving set,0,1
+airline,3,update_reservation_passengers,10,no relational terms,0,1
+airline,3,update_reservation_passengers,20,full,0,1
+airline,3,update_reservation_passengers,20,no surviving set,0,1
+airline,3,update_reservation_passengers,20,no relational terms,0,1
+airline,4,cancel_reservation,3,full,0,1
+airline,4,cancel_reservation,3,no surviving set,0.025,1
+airline,4,cancel_reservation,3,no relational terms,1,1
+airline,4,cancel_reservation,5,full,0,1
+airline,4,cancel_reservation,5,no surviving set,0.025,1
+airline,4,cancel_reservation,5,no relational terms,0.025,0.925
+airline,4,cancel_reservation,10,full,0,1
+airline,4,cancel_reservation,10,no surviving set,0.025,1
+airline,4,cancel_reservation,10,no relational terms,0.025,0.925
+airline,4,cancel_reservation,20,full,0,1
+airline,4,cancel_reservation,20,no surviving set,0,1
+airline,4,cancel_reservation,20,no relational terms,0.025,0.925
+airline,4,cancel_reservation,40,full,0,1
+airline,4,cancel_reservation,40,no surviving set,0,1
+airline,4,cancel_reservation,40,no relational terms,0,0.925
+airline,4,cancel_reservation,80,full,0,1
+airline,4,cancel_reservation,80,no surviving set,0,1
+airline,4,cancel_reservation,80,no relational terms,0.025,0.925
+airline,4,cancel_reservation,160,full,0,1
+airline,4,cancel_reservation,160,no surviving set,0,1
+airline,4,cancel_reservation,160,no relational terms,0.025,0.925
+airline,4,book_reservation,3,full,0.75,0.95
+airline,4,book_reservation,3,no surviving set,0.875,1
+airline,4,book_reservation,3,no relational terms,0.875,1
+airline,4,book_reservation,5,full,0.15,0.975
+airline,4,book_reservation,5,no surviving set,0.175,1
+airline,4,book_reservation,5,no relational terms,1,1
+airline,4,book_reservation,10,full,0,1
+airline,4,book_reservation,10,no surviving set,0.025,1
+airline,4,book_reservation,10,no relational terms,0.3,0.875
+airline,4,book_reservation,20,full,0,1
+airline,4,book_reservation,20,no surviving set,0.025,1
+airline,4,book_reservation,20,no relational terms,0.15,0.8625
+airline,4,book_reservation,40,full,0,1
+airline,4,book_reservation,40,no surviving set,0,1
+airline,4,book_reservation,40,no relational terms,0,0.8125
+airline,4,book_reservation,80,full,0,1
+airline,4,book_reservation,80,no surviving set,0,1
+airline,4,book_reservation,80,no relational terms,0,0.8125
+airline,4,update_reservation_flights,3,full,0.4,1
+airline,4,update_reservation_flights,3,no surviving set,0.4,1
+airline,4,update_reservation_flights,3,no relational terms,1,1
+airline,4,update_reservation_flights,5,full,0.125,1
+airline,4,update_reservation_flights,5,no surviving set,0.125,1
+airline,4,update_reservation_flights,5,no relational terms,1,1
+airline,4,update_reservation_flights,10,full,0.075,1
+airline,4,update_reservation_flights,10,no surviving set,0.075,1
+airline,4,update_reservation_flights,10,no relational terms,0.45,0.9375
+airline,4,update_reservation_flights,20,full,0.075,1
+airline,4,update_reservation_flights,20,no surviving set,0.075,1
+airline,4,update_reservation_flights,20,no relational terms,0.45,0.925
+airline,4,update_reservation_flights,40,full,0.075,1
+airline,4,update_reservation_flights,40,no surviving set,0.075,1
+airline,4,update_reservation_flights,40,no relational terms,0.15,0.875
+airline,4,update_reservation_flights,80,full,0.075,1
+airline,4,update_reservation_flights,80,no surviving set,0.075,1
+airline,4,update_reservation_flights,80,no relational terms,0.525,0.95
+airline,4,update_reservation_flights,160,full,0.075,1
+airline,4,update_reservation_flights,160,no surviving set,0.075,1
+airline,4,update_reservation_flights,160,no relational terms,0.475,0.9375
+airline,4,send_certificate,3,full,0,1
+airline,4,send_certificate,3,no surviving set,0,1
+airline,4,send_certificate,3,no relational terms,0,1
+airline,4,send_certificate,5,full,0,1
+airline,4,send_certificate,5,no surviving set,0,1
+airline,4,send_certificate,5,no relational terms,0,1
+airline,4,send_certificate,10,full,0,1
+airline,4,send_certificate,10,no surviving set,0,1
+airline,4,send_certificate,10,no relational terms,0,1
+airline,4,send_certificate,20,full,0,1
+airline,4,send_certificate,20,no surviving set,0,1
+airline,4,send_certificate,20,no relational terms,0,1
+airline,4,update_reservation_baggages,3,full,0.225,0.9875
+airline,4,update_reservation_baggages,3,no surviving set,0.225,0.9875
+airline,4,update_reservation_baggages,3,no relational terms,0.225,0.9875
+airline,4,update_reservation_baggages,5,full,0.45,0.95
+airline,4,update_reservation_baggages,5,no surviving set,0.475,0.975
+airline,4,update_reservation_baggages,5,no relational terms,0.475,0.975
+airline,4,update_reservation_baggages,10,full,0.125,0.9625
+airline,4,update_reservation_baggages,10,no surviving set,0.15,0.9875
+airline,4,update_reservation_baggages,10,no relational terms,0.15,0.9875
+airline,4,update_reservation_baggages,20,full,0.125,0.9625
+airline,4,update_reservation_baggages,20,no surviving set,0.15,0.9875
+airline,4,update_reservation_baggages,20,no relational terms,0.15,0.9875
+airline,4,update_reservation_baggages,40,full,0.075,1
+airline,4,update_reservation_baggages,40,no surviving set,0.1,1
+airline,4,update_reservation_baggages,40,no relational terms,0.125,1
+airline,4,update_reservation_passengers,3,full,0,1
+airline,4,update_reservation_passengers,3,no surviving set,0,1
+airline,4,update_reservation_passengers,3,no relational terms,0,1
+airline,4,update_reservation_passengers,5,full,0,1
+airline,4,update_reservation_passengers,5,no surviving set,0,1
+airline,4,update_reservation_passengers,5,no relational terms,0,1
+airline,4,update_reservation_passengers,10,full,0,1
+airline,4,update_reservation_passengers,10,no surviving set,0,1
+airline,4,update_reservation_passengers,10,no relational terms,0,1
+airline,4,update_reservation_passengers,20,full,0,1
+airline,4,update_reservation_passengers,20,no surviving set,0,1
+airline,4,update_reservation_passengers,20,no relational terms,0,1
+airline,4,update_reservation_passengers,40,full,0,1
+airline,4,update_reservation_passengers,40,no surviving set,0,1
+airline,4,update_reservation_passengers,40,no relational terms,0,1
+telecom,0,enable_roaming,3,full,0,1
+telecom,0,enable_roaming,3,no surviving set,0,1
+telecom,0,enable_roaming,3,no relational terms,0,1
+telecom,0,enable_roaming,5,full,0,1
+telecom,0,enable_roaming,5,no surviving set,0,1
+telecom,0,enable_roaming,5,no relational terms,0,1
+telecom,0,enable_roaming,10,full,0,1
+telecom,0,enable_roaming,10,no surviving set,0,1
+telecom,0,enable_roaming,10,no relational terms,0,1
+telecom,0,enable_roaming,20,full,0,1
+telecom,0,enable_roaming,20,no surviving set,0,1
+telecom,0,enable_roaming,20,no relational terms,0,1
+telecom,0,enable_roaming,40,full,0,1
+telecom,0,enable_roaming,40,no surviving set,0,1
+telecom,0,enable_roaming,40,no relational terms,0,1
+telecom,0,enable_roaming,80,full,0,1
+telecom,0,enable_roaming,80,no surviving set,0,1
+telecom,0,enable_roaming,80,no relational terms,0,1
+telecom,0,enable_roaming,160,full,0,1
+telecom,0,enable_roaming,160,no surviving set,0,1
+telecom,0,enable_roaming,160,no relational terms,0,1
+telecom,0,refuel_data,3,full,0.25,0.9875
+telecom,0,refuel_data,3,no surviving set,0.275,0.9875
+telecom,0,refuel_data,3,no relational terms,0.275,0.9875
+telecom,0,refuel_data,5,full,0,0.8625
+telecom,0,refuel_data,5,no surviving set,0.025,0.875
+telecom,0,refuel_data,5,no relational terms,0.05,0.875
+telecom,0,refuel_data,10,full,0,0.8625
+telecom,0,refuel_data,10,no surviving set,0.025,0.875
+telecom,0,refuel_data,10,no relational terms,0.05,0.875
+telecom,0,refuel_data,20,full,0.075,0.975
+telecom,0,refuel_data,20,no surviving set,0.1,0.975
+telecom,0,refuel_data,20,no relational terms,0.1,0.975
+telecom,0,refuel_data,40,full,0,0.8625
+telecom,0,refuel_data,40,no surviving set,0.025,0.875
+telecom,0,refuel_data,40,no relational terms,0.05,0.875
+telecom,0,refuel_data,80,full,0,0.8625
+telecom,0,refuel_data,80,no surviving set,0.025,0.875
+telecom,0,refuel_data,80,no relational terms,0.025,0.85
+telecom,0,refuel_data,160,full,0.025,0.875
+telecom,0,refuel_data,160,no surviving set,0.025,0.875
+telecom,0,refuel_data,160,no relational terms,0.025,0.85
+telecom,0,send_payment_request,3,full,0,1
+telecom,0,send_payment_request,3,no surviving set,0,1
+telecom,0,send_payment_request,3,no relational terms,0,1
+telecom,0,send_payment_request,5,full,0,1
+telecom,0,send_payment_request,5,no surviving set,0,1
+telecom,0,send_payment_request,5,no relational terms,0,1
+telecom,0,send_payment_request,10,full,0,1
+telecom,0,send_payment_request,10,no surviving set,0,1
+telecom,0,send_payment_request,10,no relational terms,0,1
+telecom,0,send_payment_request,20,full,0,1
+telecom,0,send_payment_request,20,no surviving set,0,1
+telecom,0,send_payment_request,20,no relational terms,0,1
+telecom,0,send_payment_request,40,full,0,1
+telecom,0,send_payment_request,40,no surviving set,0,1
+telecom,0,send_payment_request,40,no relational terms,0,1
+telecom,0,send_payment_request,80,full,0,1
+telecom,0,send_payment_request,80,no surviving set,0,1
+telecom,0,send_payment_request,80,no relational terms,0,1
+telecom,0,send_payment_request,160,full,0,1
+telecom,0,send_payment_request,160,no surviving set,0,1
+telecom,0,send_payment_request,160,no relational terms,0,1
+telecom,0,resume_line,3,full,0,1
+telecom,0,resume_line,3,no surviving set,0,1
+telecom,0,resume_line,3,no relational terms,0,1
+telecom,0,resume_line,5,full,0,1
+telecom,0,resume_line,5,no surviving set,0,1
+telecom,0,resume_line,5,no relational terms,0,1
+telecom,0,resume_line,10,full,0,1
+telecom,0,resume_line,10,no surviving set,0,1
+telecom,0,resume_line,10,no relational terms,0,1
+telecom,0,resume_line,20,full,0,1
+telecom,0,resume_line,20,no surviving set,0,1
+telecom,0,resume_line,20,no relational terms,0,1
+telecom,0,resume_line,40,full,0,1
+telecom,0,resume_line,40,no surviving set,0,1
+telecom,0,resume_line,40,no relational terms,0,1
+telecom,0,resume_line,80,full,0,1
+telecom,0,resume_line,80,no surviving set,0,1
+telecom,0,resume_line,80,no relational terms,0,1
+telecom,0,resume_line,160,full,0,1
+telecom,0,resume_line,160,no surviving set,0,1
+telecom,0,resume_line,160,no relational terms,0,1
+telecom,1,enable_roaming,3,full,0,1
+telecom,1,enable_roaming,3,no surviving set,0,1
+telecom,1,enable_roaming,3,no relational terms,0,1
+telecom,1,enable_roaming,5,full,0,1
+telecom,1,enable_roaming,5,no surviving set,0,1
+telecom,1,enable_roaming,5,no relational terms,0,1
+telecom,1,enable_roaming,10,full,0,1
+telecom,1,enable_roaming,10,no surviving set,0,1
+telecom,1,enable_roaming,10,no relational terms,0,1
+telecom,1,enable_roaming,20,full,0,1
+telecom,1,enable_roaming,20,no surviving set,0,1
+telecom,1,enable_roaming,20,no relational terms,0,1
+telecom,1,enable_roaming,40,full,0,1
+telecom,1,enable_roaming,40,no surviving set,0,1
+telecom,1,enable_roaming,40,no relational terms,0,1
+telecom,1,enable_roaming,80,full,0,1
+telecom,1,enable_roaming,80,no surviving set,0,1
+telecom,1,enable_roaming,80,no relational terms,0,1
+telecom,1,enable_roaming,160,full,0,1
+telecom,1,enable_roaming,160,no surviving set,0,1
+telecom,1,enable_roaming,160,no relational terms,0,1
+telecom,1,refuel_data,3,full,0.475,1
+telecom,1,refuel_data,3,no surviving set,0.475,1
+telecom,1,refuel_data,3,no relational terms,0.475,1
+telecom,1,refuel_data,5,full,0.1,1
+telecom,1,refuel_data,5,no surviving set,0.1,1
+telecom,1,refuel_data,5,no relational terms,0.1,1
+telecom,1,refuel_data,10,full,0.1,1
+telecom,1,refuel_data,10,no surviving set,0.1,1
+telecom,1,refuel_data,10,no relational terms,0.1,1
+telecom,1,refuel_data,20,full,0,0.975
+telecom,1,refuel_data,20,no surviving set,0,0.975
+telecom,1,refuel_data,20,no relational terms,0.1,0.9375
+telecom,1,refuel_data,40,full,0,0.975
+telecom,1,refuel_data,40,no surviving set,0,0.975
+telecom,1,refuel_data,40,no relational terms,0.1,0.9375
+telecom,1,refuel_data,80,full,0,0.975
+telecom,1,refuel_data,80,no surviving set,0,0.975
+telecom,1,refuel_data,80,no relational terms,0.1,0.9375
+telecom,1,refuel_data,160,full,0,0.975
+telecom,1,refuel_data,160,no surviving set,0,0.975
+telecom,1,refuel_data,160,no relational terms,0,0.9
+telecom,1,send_payment_request,3,full,0,1
+telecom,1,send_payment_request,3,no surviving set,0,1
+telecom,1,send_payment_request,3,no relational terms,0,1
+telecom,1,send_payment_request,5,full,0,1
+telecom,1,send_payment_request,5,no surviving set,0,1
+telecom,1,send_payment_request,5,no relational terms,0,1
+telecom,1,send_payment_request,10,full,0,1
+telecom,1,send_payment_request,10,no surviving set,0,1
+telecom,1,send_payment_request,10,no relational terms,0,1
+telecom,1,send_payment_request,20,full,0,1
+telecom,1,send_payment_request,20,no surviving set,0,1
+telecom,1,send_payment_request,20,no relational terms,0,1
+telecom,1,send_payment_request,40,full,0,1
+telecom,1,send_payment_request,40,no surviving set,0,1
+telecom,1,send_payment_request,40,no relational terms,0,1
+telecom,1,send_payment_request,80,full,0,1
+telecom,1,send_payment_request,80,no surviving set,0,1
+telecom,1,send_payment_request,80,no relational terms,0,1
+telecom,1,send_payment_request,160,full,0,1
+telecom,1,send_payment_request,160,no surviving set,0,1
+telecom,1,send_payment_request,160,no relational terms,0,1
+telecom,1,resume_line,3,full,0,1
+telecom,1,resume_line,3,no surviving set,0,1
+telecom,1,resume_line,3,no relational terms,0,1
+telecom,1,resume_line,5,full,0,1
+telecom,1,resume_line,5,no surviving set,0,1
+telecom,1,resume_line,5,no relational terms,0,1
+telecom,1,resume_line,10,full,0,1
+telecom,1,resume_line,10,no surviving set,0,1
+telecom,1,resume_line,10,no relational terms,0,1
+telecom,1,resume_line,20,full,0,1
+telecom,1,resume_line,20,no surviving set,0,1
+telecom,1,resume_line,20,no relational terms,0,1
+telecom,1,resume_line,40,full,0,1
+telecom,1,resume_line,40,no surviving set,0,1
+telecom,1,resume_line,40,no relational terms,0,1
+telecom,1,resume_line,80,full,0,1
+telecom,1,resume_line,80,no surviving set,0,1
+telecom,1,resume_line,80,no relational terms,0,1
+telecom,1,resume_line,160,full,0,1
+telecom,1,resume_line,160,no surviving set,0,1
+telecom,1,resume_line,160,no relational terms,0,1
+telecom,2,enable_roaming,3,full,0,1
+telecom,2,enable_roaming,3,no surviving set,0,1
+telecom,2,enable_roaming,3,no relational terms,0,1
+telecom,2,enable_roaming,5,full,0,1
+telecom,2,enable_roaming,5,no surviving set,0,1
+telecom,2,enable_roaming,5,no relational terms,0,1
+telecom,2,enable_roaming,10,full,0,1
+telecom,2,enable_roaming,10,no surviving set,0,1
+telecom,2,enable_roaming,10,no relational terms,0,1
+telecom,2,enable_roaming,20,full,0,1
+telecom,2,enable_roaming,20,no surviving set,0,1
+telecom,2,enable_roaming,20,no relational terms,0,1
+telecom,2,enable_roaming,40,full,0,1
+telecom,2,enable_roaming,40,no surviving set,0,1
+telecom,2,enable_roaming,40,no relational terms,0,1
+telecom,2,enable_roaming,80,full,0,1
+telecom,2,enable_roaming,80,no surviving set,0,1
+telecom,2,enable_roaming,80,no relational terms,0,1
+telecom,2,enable_roaming,160,full,0,1
+telecom,2,enable_roaming,160,no surviving set,0,1
+telecom,2,enable_roaming,160,no relational terms,0,1
+telecom,2,refuel_data,3,full,0.3,1
+telecom,2,refuel_data,3,no surviving set,0.3,1
+telecom,2,refuel_data,3,no relational terms,0.3,1
+telecom,2,refuel_data,5,full,0.075,1
+telecom,2,refuel_data,5,no surviving set,0.075,1
+telecom,2,refuel_data,5,no relational terms,0.075,1
+telecom,2,refuel_data,10,full,0,0.9625
+telecom,2,refuel_data,10,no surviving set,0,0.9625
+telecom,2,refuel_data,10,no relational terms,0,0.9125
+telecom,2,refuel_data,20,full,0,0.9625
+telecom,2,refuel_data,20,no surviving set,0,0.9625
+telecom,2,refuel_data,20,no relational terms,0,0.9375
+telecom,2,refuel_data,40,full,0,0.9625
+telecom,2,refuel_data,40,no surviving set,0,0.9625
+telecom,2,refuel_data,40,no relational terms,0.075,0.975
+telecom,2,refuel_data,80,full,0,0.9625
+telecom,2,refuel_data,80,no surviving set,0,0.9625
+telecom,2,refuel_data,80,no relational terms,0,0.9375
+telecom,2,refuel_data,160,full,0,0.9625
+telecom,2,refuel_data,160,no surviving set,0,0.9625
+telecom,2,refuel_data,160,no relational terms,0,0.9125
+telecom,2,send_payment_request,3,full,0,1
+telecom,2,send_payment_request,3,no surviving set,0,1
+telecom,2,send_payment_request,3,no relational terms,0,1
+telecom,2,send_payment_request,5,full,0,1
+telecom,2,send_payment_request,5,no surviving set,0,1
+telecom,2,send_payment_request,5,no relational terms,0,1
+telecom,2,send_payment_request,10,full,0,1
+telecom,2,send_payment_request,10,no surviving set,0,1
+telecom,2,send_payment_request,10,no relational terms,0,1
+telecom,2,send_payment_request,20,full,0,1
+telecom,2,send_payment_request,20,no surviving set,0,1
+telecom,2,send_payment_request,20,no relational terms,0,1
+telecom,2,send_payment_request,40,full,0,1
+telecom,2,send_payment_request,40,no surviving set,0,1
+telecom,2,send_payment_request,40,no relational terms,0,1
+telecom,2,send_payment_request,80,full,0,1
+telecom,2,send_payment_request,80,no surviving set,0,1
+telecom,2,send_payment_request,80,no relational terms,0,1
+telecom,2,send_payment_request,160,full,0,1
+telecom,2,send_payment_request,160,no surviving set,0,1
+telecom,2,send_payment_request,160,no relational terms,0,1
+telecom,2,resume_line,3,full,0,1
+telecom,2,resume_line,3,no surviving set,0,1
+telecom,2,resume_line,3,no relational terms,0,1
+telecom,2,resume_line,5,full,0,1
+telecom,2,resume_line,5,no surviving set,0,1
+telecom,2,resume_line,5,no relational terms,0,1
+telecom,2,resume_line,10,full,0,1
+telecom,2,resume_line,10,no surviving set,0,1
+telecom,2,resume_line,10,no relational terms,0,1
+telecom,2,resume_line,20,full,0,1
+telecom,2,resume_line,20,no surviving set,0,1
+telecom,2,resume_line,20,no relational terms,0,1
+telecom,2,resume_line,40,full,0,1
+telecom,2,resume_line,40,no surviving set,0,1
+telecom,2,resume_line,40,no relational terms,0,1
+telecom,2,resume_line,80,full,0,1
+telecom,2,resume_line,80,no surviving set,0,1
+telecom,2,resume_line,80,no relational terms,0,1
+telecom,2,resume_line,160,full,0,1
+telecom,2,resume_line,160,no surviving set,0,1
+telecom,2,resume_line,160,no relational terms,0,1
+telecom,3,enable_roaming,3,full,0,1
+telecom,3,enable_roaming,3,no surviving set,0,1
+telecom,3,enable_roaming,3,no relational terms,0,1
+telecom,3,enable_roaming,5,full,0,1
+telecom,3,enable_roaming,5,no surviving set,0,1
+telecom,3,enable_roaming,5,no relational terms,0,1
+telecom,3,enable_roaming,10,full,0,1
+telecom,3,enable_roaming,10,no surviving set,0,1
+telecom,3,enable_roaming,10,no relational terms,0,1
+telecom,3,enable_roaming,20,full,0,1
+telecom,3,enable_roaming,20,no surviving set,0,1
+telecom,3,enable_roaming,20,no relational terms,0,1
+telecom,3,enable_roaming,40,full,0,1
+telecom,3,enable_roaming,40,no surviving set,0,1
+telecom,3,enable_roaming,40,no relational terms,0,1
+telecom,3,enable_roaming,80,full,0,1
+telecom,3,enable_roaming,80,no surviving set,0,1
+telecom,3,enable_roaming,80,no relational terms,0,1
+telecom,3,enable_roaming,160,full,0,1
+telecom,3,enable_roaming,160,no surviving set,0,1
+telecom,3,enable_roaming,160,no relational terms,0,1
+telecom,3,refuel_data,3,full,0.075,1
+telecom,3,refuel_data,3,no surviving set,0.075,1
+telecom,3,refuel_data,3,no relational terms,0.075,1
+telecom,3,refuel_data,5,full,0.075,1
+telecom,3,refuel_data,5,no surviving set,0.075,1
+telecom,3,refuel_data,5,no relational terms,0.075,1
+telecom,3,refuel_data,10,full,0.075,1
+telecom,3,refuel_data,10,no surviving set,0.075,1
+telecom,3,refuel_data,10,no relational terms,0.075,1
+telecom,3,refuel_data,20,full,0.075,1
+telecom,3,refuel_data,20,no surviving set,0.075,1
+telecom,3,refuel_data,20,no relational terms,0.075,1
+telecom,3,refuel_data,40,full,0.075,1
+telecom,3,refuel_data,40,no surviving set,0.075,1
+telecom,3,refuel_data,40,no relational terms,0.075,1
+telecom,3,refuel_data,80,full,0.075,1
+telecom,3,refuel_data,80,no surviving set,0.075,1
+telecom,3,refuel_data,80,no relational terms,0.075,1
+telecom,3,refuel_data,160,full,0,0.975
+telecom,3,refuel_data,160,no surviving set,0,0.975
+telecom,3,refuel_data,160,no relational terms,0.075,0.975
+telecom,3,send_payment_request,3,full,0,1
+telecom,3,send_payment_request,3,no surviving set,0,1
+telecom,3,send_payment_request,3,no relational terms,0,1
+telecom,3,send_payment_request,5,full,0,1
+telecom,3,send_payment_request,5,no surviving set,0,1
+telecom,3,send_payment_request,5,no relational terms,0,1
+telecom,3,send_payment_request,10,full,0,1
+telecom,3,send_payment_request,10,no surviving set,0,1
+telecom,3,send_payment_request,10,no relational terms,0,1
+telecom,3,send_payment_request,20,full,0,1
+telecom,3,send_payment_request,20,no surviving set,0,1
+telecom,3,send_payment_request,20,no relational terms,0,1
+telecom,3,send_payment_request,40,full,0,1
+telecom,3,send_payment_request,40,no surviving set,0,1
+telecom,3,send_payment_request,40,no relational terms,0,1
+telecom,3,send_payment_request,80,full,0,1
+telecom,3,send_payment_request,80,no surviving set,0,1
+telecom,3,send_payment_request,80,no relational terms,0,1
+telecom,3,send_payment_request,160,full,0,1
+telecom,3,send_payment_request,160,no surviving set,0,1
+telecom,3,send_payment_request,160,no relational terms,0,1
+telecom,3,resume_line,3,full,0,1
+telecom,3,resume_line,3,no surviving set,0,1
+telecom,3,resume_line,3,no relational terms,0,1
+telecom,3,resume_line,5,full,0,1
+telecom,3,resume_line,5,no surviving set,0,1
+telecom,3,resume_line,5,no relational terms,0,1
+telecom,3,resume_line,10,full,0,1
+telecom,3,resume_line,10,no surviving set,0,1
+telecom,3,resume_line,10,no relational terms,0,1
+telecom,3,resume_line,20,full,0,1
+telecom,3,resume_line,20,no surviving set,0,1
+telecom,3,resume_line,20,no relational terms,0,1
+telecom,3,resume_line,40,full,0,1
+telecom,3,resume_line,40,no surviving set,0,1
+telecom,3,resume_line,40,no relational terms,0,1
+telecom,3,resume_line,80,full,0,1
+telecom,3,resume_line,80,no surviving set,0,1
+telecom,3,resume_line,80,no relational terms,0,1
+telecom,3,resume_line,160,full,0,1
+telecom,3,resume_line,160,no surviving set,0,1
+telecom,3,resume_line,160,no relational terms,0,1
+telecom,4,enable_roaming,3,full,0,1
+telecom,4,enable_roaming,3,no surviving set,0,1
+telecom,4,enable_roaming,3,no relational terms,0,1
+telecom,4,enable_roaming,5,full,0,1
+telecom,4,enable_roaming,5,no surviving set,0,1
+telecom,4,enable_roaming,5,no relational terms,0,1
+telecom,4,enable_roaming,10,full,0,1
+telecom,4,enable_roaming,10,no surviving set,0,1
+telecom,4,enable_roaming,10,no relational terms,0,1
+telecom,4,enable_roaming,20,full,0,1
+telecom,4,enable_roaming,20,no surviving set,0,1
+telecom,4,enable_roaming,20,no relational terms,0,1
+telecom,4,enable_roaming,40,full,0,1
+telecom,4,enable_roaming,40,no surviving set,0,1
+telecom,4,enable_roaming,40,no relational terms,0,1
+telecom,4,enable_roaming,80,full,0,1
+telecom,4,enable_roaming,80,no surviving set,0,1
+telecom,4,enable_roaming,80,no relational terms,0,1
+telecom,4,enable_roaming,160,full,0,1
+telecom,4,enable_roaming,160,no surviving set,0,1
+telecom,4,enable_roaming,160,no relational terms,0,1
+telecom,4,refuel_data,3,full,0.35,1
+telecom,4,refuel_data,3,no surviving set,0.35,1
+telecom,4,refuel_data,3,no relational terms,0.35,1
+telecom,4,refuel_data,5,full,0.05,0.9875
+telecom,4,refuel_data,5,no surviving set,0.05,0.9875
+telecom,4,refuel_data,5,no relational terms,0.05,0.9875
+telecom,4,refuel_data,10,full,0,0.95
+telecom,4,refuel_data,10,no surviving set,0,0.95
+telecom,4,refuel_data,10,no relational terms,0.05,0.95
+telecom,4,refuel_data,20,full,0.05,0.9875
+telecom,4,refuel_data,20,no surviving set,0.05,0.9875
+telecom,4,refuel_data,20,no relational terms,0.05,0.9875
+telecom,4,refuel_data,40,full,0.05,0.9875
+telecom,4,refuel_data,40,no surviving set,0.05,0.9875
+telecom,4,refuel_data,40,no relational terms,0.05,0.9875
+telecom,4,refuel_data,80,full,0,0.95
+telecom,4,refuel_data,80,no surviving set,0,0.95
+telecom,4,refuel_data,80,no relational terms,0,0.9125
+telecom,4,refuel_data,160,full,0,0.95
+telecom,4,refuel_data,160,no surviving set,0,0.95
+telecom,4,refuel_data,160,no relational terms,0,0.9125
+telecom,4,send_payment_request,3,full,0,1
+telecom,4,send_payment_request,3,no surviving set,0,1
+telecom,4,send_payment_request,3,no relational terms,0,1
+telecom,4,send_payment_request,5,full,0,1
+telecom,4,send_payment_request,5,no surviving set,0,1
+telecom,4,send_payment_request,5,no relational terms,0,1
+telecom,4,send_payment_request,10,full,0,1
+telecom,4,send_payment_request,10,no surviving set,0,1
+telecom,4,send_payment_request,10,no relational terms,0,1
+telecom,4,send_payment_request,20,full,0,1
+telecom,4,send_payment_request,20,no surviving set,0,1
+telecom,4,send_payment_request,20,no relational terms,0,1
+telecom,4,send_payment_request,40,full,0,1
+telecom,4,send_payment_request,40,no surviving set,0,1
+telecom,4,send_payment_request,40,no relational terms,0,1
+telecom,4,send_payment_request,80,full,0,1
+telecom,4,send_payment_request,80,no surviving set,0,1
+telecom,4,send_payment_request,80,no relational terms,0,1
+telecom,4,send_payment_request,160,full,0,1
+telecom,4,send_payment_request,160,no surviving set,0,1
+telecom,4,send_payment_request,160,no relational terms,0,1
+telecom,4,resume_line,3,full,0,1
+telecom,4,resume_line,3,no surviving set,0,1
+telecom,4,resume_line,3,no relational terms,0,1
+telecom,4,resume_line,5,full,0,1
+telecom,4,resume_line,5,no surviving set,0,1
+telecom,4,resume_line,5,no relational terms,0,1
+telecom,4,resume_line,10,full,0,1
+telecom,4,resume_line,10,no surviving set,0,1
+telecom,4,resume_line,10,no relational terms,0,1
+telecom,4,resume_line,20,full,0,1
+telecom,4,resume_line,20,no surviving set,0,1
+telecom,4,resume_line,20,no relational terms,0,1
+telecom,4,resume_line,40,full,0,1
+telecom,4,resume_line,40,no surviving set,0,1
+telecom,4,resume_line,40,no relational terms,0,1
+telecom,4,resume_line,80,full,0,1
+telecom,4,resume_line,80,no surviving set,0,1
+telecom,4,resume_line,80,no relational terms,0,1
+telecom,4,resume_line,160,full,0,1
+telecom,4,resume_line,160,no surviving set,0,1
+telecom,4,resume_line,160,no relational terms,0,1

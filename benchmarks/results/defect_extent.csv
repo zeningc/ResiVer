@@ -1,0 +1,9 @@
+quantity,value
+successful calls,912
+calls with several items,95
+corrupted calls,95
+affected episodes,95
+affected agent models,28
+affected episodes graded as correct,48
+mean price error,180.379
+largest price error,420.09

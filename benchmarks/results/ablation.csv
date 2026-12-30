@@ -1,0 +1,13 @@
+domain,variant,auroc,std
+retail,delta majority,0.906791,0.00655199
+retail,with self-witness,0.906791,0.00655199
+retail,with reliability weights,0.926183,0.00662177
+retail,full,0.934722,0.00646351
+retail,"full, omissions not modelled",0.934744,0.00646385
+retail,"full, supervised accuracies",0.934718,0.00654664
+airline,delta majority,0.867691,0.00770667
+airline,with self-witness,0.867691,0.00770667
+airline,with reliability weights,0.876431,0.00795205
+airline,full,0.884426,0.00795763
+airline,"full, omissions not modelled",0.881451,0.00782958
+airline,"full, supervised accuracies",0.879444,0.00766247

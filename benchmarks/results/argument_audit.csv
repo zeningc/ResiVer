@@ -1,0 +1,7 @@
+collection,tool,argument,persisted,ignored,unchanged
+tau-bench airline,update_reservation_baggages,nonfree_baggages,18,0,42
+tau-bench airline,update_reservation_baggages,total_baggages,59,0,1
+tau-bench airline,update_reservation_flights,cabin,0,150,53
+tau2-bench airline,update_reservation_baggages,nonfree_baggages,32,0,118
+tau2-bench airline,update_reservation_baggages,total_baggages,140,0,10
+tau2-bench airline,update_reservation_flights,cabin,353,0,138

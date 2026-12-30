@@ -1,0 +1,9 @@
+domain,replicas,method,auroc
+retail,same model,ResiVer,0.876436
+retail,same model,Delta majority,0.883226
+retail,other models,ResiVer,0.915575
+retail,other models,Delta majority,0.914486
+airline,same model,ResiVer,0.8147
+airline,same model,Delta majority,0.82248
+airline,other models,ResiVer,0.859651
+airline,other models,Delta majority,0.867973

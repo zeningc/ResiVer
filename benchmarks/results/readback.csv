@@ -1,0 +1,9 @@
+domain,policy,reads_per_episode,rounds_per_episode,visible_share,recall,unverified_messages
+retail,eager,1.725,1.59667,0.885307,1,0
+retail,primary record,1.59667,1.59667,0.885307,0.987463,0.018209
+retail,end of episode,1.575,1,0.885307,0.998507,1.46955
+retail,claim-gated,1.66333,1.30167,0.885307,1,0
+airline,eager,2.23714,1.69714,0.841663,1,0
+airline,primary record,1.69714,1.69714,0.841663,0.90566,0.259156
+airline,end of episode,1.95429,1,0.841663,0.995006,1.92286
+airline,claim-gated,2.07714,1.27143,0.841663,0.997225,0.00277469

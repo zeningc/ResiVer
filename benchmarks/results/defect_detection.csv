@@ -1,0 +1,46 @@
+detector,seed,corrupted,recall,correct,false_alarms
+Status check,0,78,0,634,0
+State-changed,0,78,0,634,0
+Argument echo,0,78,0,634,0
+Isolation forest,0,78,0.628205,634,0.0394322
+Delta template,0,78,0,634,0
+TCR-State,0,78,0.0769231,634,0.0141956
+Unary invariants,0,78,0,634,0
+ResiVer,0,78,1,634,0
+"ResiVer, no stratification",0,78,0.884615,634,0
+Status check,1,76,0,636,0
+State-changed,1,76,0,636,0
+Argument echo,1,76,0,636,0
+Isolation forest,1,76,0.407895,636,0.0204403
+Delta template,1,76,0,636,0
+TCR-State,1,76,0.105263,636,0.0408805
+Unary invariants,1,76,0,636,0
+ResiVer,1,76,1,636,0
+"ResiVer, no stratification",1,76,0,636,0
+Status check,2,78,0,634,0
+State-changed,2,78,0,634,0
+Argument echo,2,78,0,634,0
+Isolation forest,2,78,0.435897,634,0.0268139
+Delta template,2,78,0,634,0
+TCR-State,2,78,0.589744,634,0.00473186
+Unary invariants,2,78,0,634,0
+ResiVer,2,78,1,634,0
+"ResiVer, no stratification",2,78,0.846154,634,0
+Status check,3,73,0,639,0
+State-changed,3,73,0,639,0
+Argument echo,3,73,0,639,0
+Isolation forest,3,73,0.0958904,639,0.057903
+Delta template,3,73,0,639,0
+TCR-State,3,73,0.287671,639,0
+Unary invariants,3,73,0,639,0
+ResiVer,3,73,1,639,0
+"ResiVer, no stratification",3,73,0,639,0
+Status check,4,77,0,635,0
+State-changed,4,77,0,635,0
+Argument echo,4,77,0,635,0
+Isolation forest,4,77,0.545455,635,0.0330709
+Delta template,4,77,0,635,0
+TCR-State,4,77,0.298701,635,0.0204724
+Unary invariants,4,77,0,635,0
+ResiVer,4,77,1,635,0
+"ResiVer, no stratification",4,77,0.766234,635,0
